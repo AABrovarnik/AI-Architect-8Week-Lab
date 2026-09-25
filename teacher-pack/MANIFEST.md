@@ -1,0 +1,21 @@
+# Manifest
+
+- `01_WEEK_REQUIREMENTS.md` — 2027 bytes
+- `02_WEEK_SYSTEM_DESIGN.md` — 1393 bytes
+- `03_WEEK_LLM_ARCHITECTURE.md` — 1199 bytes
+- `04_WEEK_RAG_MEMORY.md` — 1010 bytes
+- `05_WEEK_AGENTS_MCP.md` — 1245 bytes
+- `06_WEEK_EVAL_SECURITY.md` — 1118 bytes
+- `07_WEEK_PRODUCTION_OBSERVABILITY.md` — 1011 bytes
+- `08_WEEK_RELIABILITY_CTO.md` — 1102 bytes
+- `AI_MENTOR_PROMPTS.md` — 5969 bytes
+- `ASSIGNMENTS.md` — 1658 bytes
+- `CTO_CHALLENGE.md` — 2248 bytes
+- `LEARNING_PLAN.md` — 4853 bytes
+- `MASTER_TEACHER_PACK.md` — 44642 bytes
+- `PROGRESS_TRACKER.md` — 1168 bytes
+- `PROJECT_STRUCTURE.md` — 1325 bytes
+- `QUIZ_BANK.md` — 9955 bytes
+- `README.md` — 2992 bytes
+- `RESOURCES.md` — 1983 bytes
+- `TEACHER_GUIDE.md` — 1490 bytes
