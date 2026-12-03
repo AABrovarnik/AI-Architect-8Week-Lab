@@ -1,0 +1,246 @@
+{
+  "kind": "test-only in-memory mock",
+  "synthetic": true,
+  "distinct_owner_identities": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5"
+  ],
+  "passed": 23,
+  "total": 23,
+  "assertions": [
+    {
+      "id": "F02/owner/M1",
+      "status": "PASS",
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "id": "F02/owner/M2",
+      "status": "PASS",
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "id": "F02/owner/M3",
+      "status": "PASS",
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "id": "F02/owner/M4",
+      "status": "PASS",
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "id": "F02/owner/M5",
+      "status": "PASS",
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "id": "F01/one",
+      "status": "PASS",
+      "expected": {
+        "authorized_count": 1,
+        "actual_minor": 100000,
+        "plan_minor": 2500000
+      },
+      "actual": {
+        "authorized_count": 1,
+        "actual_minor": 100000,
+        "plan_minor": 2500000
+      }
+    },
+    {
+      "id": "F01/five",
+      "status": "PASS",
+      "expected": {
+        "authorized_count": 5,
+        "actual_minor": 1500000,
+        "plan_minor": 2500000
+      },
+      "actual": {
+        "authorized_count": 5,
+        "actual_minor": 1500000,
+        "plan_minor": 2500000
+      }
+    },
+    {
+      "id": "F01/six",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F01/duplicate",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F03/shared-external-id",
+      "status": "PASS",
+      "expected": 5,
+      "actual": 5
+    },
+    {
+      "id": "F02/independent-update",
+      "status": "PASS",
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "id": "F02/M2-unchanged",
+      "status": "PASS",
+      "expected": [
+        {
+          "ref": "same-ref",
+          "bank_id": "shared-bank-id",
+          "date": "2026-11-10",
+          "account": "M2-bank",
+          "type": "expense",
+          "amount_minor": 200000,
+          "description": "магазин",
+          "member_id": "M2",
+          "family_id": "F1",
+          "account_id": "M2-bank",
+          "currency": "RUB",
+          "known_at": "2026-11-10",
+          "status": "confirmed",
+          "source_system": "synthetic-bank",
+          "external_id": "shared-bank-id",
+          "transfer_pair_id": null,
+          "counterparty_member_id": null,
+          "budget_scope": "both"
+        }
+      ],
+      "actual": [
+        {
+          "ref": "same-ref",
+          "bank_id": "shared-bank-id",
+          "date": "2026-11-10",
+          "account": "M2-bank",
+          "type": "expense",
+          "amount_minor": 200000,
+          "description": "магазин",
+          "member_id": "M2",
+          "family_id": "F1",
+          "account_id": "M2-bank",
+          "currency": "RUB",
+          "known_at": "2026-11-10",
+          "status": "confirmed",
+          "source_system": "synthetic-bank",
+          "external_id": "shared-bank-id",
+          "transfer_pair_id": null,
+          "counterparty_member_id": null,
+          "budget_scope": "both"
+        }
+      ]
+    },
+    {
+      "id": "F02/retry-accepted",
+      "status": "PASS",
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "id": "F02/retry-no-duplicate",
+      "status": "PASS",
+      "expected": 6,
+      "actual": 6
+    },
+    {
+      "id": "F04/foreign-record",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F04/forged-family",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F04/forged-member",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F04/forged-kind",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F04/admin-without-owner-consent",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F05/revoked-owner-future-import",
+      "status": "PASS",
+      "expected": "denied",
+      "actual": "denied"
+    },
+    {
+      "id": "F05/revoked-excluded-and-no-detail-keys",
+      "status": "PASS",
+      "expected": {
+        "authorized_count": 4,
+        "actual_minor": 1000175,
+        "plan_minor": 2500000
+      },
+      "actual": {
+        "authorized_count": 4,
+        "actual_minor": 1000175,
+        "plan_minor": 2500000
+      }
+    },
+    {
+      "id": "F06/actual-sums-personal",
+      "status": "PASS",
+      "expected": 1000175,
+      "actual": 1000175
+    },
+    {
+      "id": "F06/one-approved-plan",
+      "status": "PASS",
+      "expected": 2500000,
+      "actual": 2500000
+    }
+  ],
+  "backend": [
+    {
+      "id": "authorization",
+      "status": "NOT_RUN",
+      "reason": "No application backend in pinned baseline"
+    },
+    {
+      "id": "RBAC",
+      "status": "NOT_RUN",
+      "reason": "No application backend in pinned baseline"
+    },
+    {
+      "id": "consent-revocation",
+      "status": "NOT_RUN",
+      "reason": "No application backend in pinned baseline"
+    },
+    {
+      "id": "storage-persistence",
+      "status": "NOT_RUN",
+      "reason": "No application backend in pinned baseline"
+    },
+    {
+      "id": "cross-identity-permission-enforcement",
+      "status": "NOT_RUN",
+      "reason": "No application backend in pinned baseline"
+    }
+  ]
+}

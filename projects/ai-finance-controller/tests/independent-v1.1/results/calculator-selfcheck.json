@@ -1,0 +1,222 @@
+{
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "tools/call",
+    "params": {
+      "name": "calculate",
+      "arguments": {
+        "jobs": [
+          {
+            "op": "half_up",
+            "numerator": -5,
+            "denominator": 2
+          },
+          {
+            "op": "half_up",
+            "numerator": 5,
+            "denominator": 2
+          },
+          {
+            "op": "half_up",
+            "numerator": 0,
+            "denominator": 11
+          },
+          {
+            "op": "half_up",
+            "numerator": 25000000000,
+            "denominator": 3000000
+          },
+          {
+            "op": "half_up",
+            "numerator": 15000000000,
+            "denominator": 2000000
+          },
+          {
+            "op": "half_up",
+            "numerator": 750000000,
+            "denominator": 1000
+          },
+          {
+            "op": "half_up",
+            "numerator": 1500001,
+            "denominator": 2
+          },
+          {
+            "op": "half_up",
+            "numerator": 90000000000000,
+            "denominator": 700001
+          },
+          {
+            "op": "half_up",
+            "numerator": 1,
+            "denominator": 7
+          },
+          {
+            "op": "half_up",
+            "numerator": -7,
+            "denominator": 8
+          }
+        ]
+      }
+    }
+  },
+  "outputs": [
+    {
+      "version": "v1",
+      "code": 0,
+      "stdout": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"values\\\":[-3,3,0,8333.833333333334,7500.5,750000.5,750001,128571245.39822157,0.6428571428571429,-1.375]}\"}]}}\n",
+      "stderr": "",
+      "assertions": [
+        {
+          "numerator": -5,
+          "denominator": 2,
+          "expected": -3,
+          "actual": -3,
+          "status": "PASS"
+        },
+        {
+          "numerator": 5,
+          "denominator": 2,
+          "expected": 3,
+          "actual": 3,
+          "status": "PASS"
+        },
+        {
+          "numerator": 0,
+          "denominator": 11,
+          "expected": 0,
+          "actual": 0,
+          "status": "PASS"
+        },
+        {
+          "numerator": 25000000000,
+          "denominator": 3000000,
+          "expected": 8333,
+          "actual": 8333.833333333334,
+          "status": "FAIL"
+        },
+        {
+          "numerator": 15000000000,
+          "denominator": 2000000,
+          "expected": 7500,
+          "actual": 7500.5,
+          "status": "FAIL"
+        },
+        {
+          "numerator": 750000000,
+          "denominator": 1000,
+          "expected": 750000,
+          "actual": 750000.5,
+          "status": "FAIL"
+        },
+        {
+          "numerator": 1500001,
+          "denominator": 2,
+          "expected": 750001,
+          "actual": 750001,
+          "status": "PASS"
+        },
+        {
+          "numerator": 90000000000000,
+          "denominator": 700001,
+          "expected": 128571245,
+          "actual": 128571245.39822157,
+          "status": "FAIL"
+        },
+        {
+          "numerator": 1,
+          "denominator": 7,
+          "expected": 0,
+          "actual": 0.6428571428571429,
+          "status": "FAIL"
+        },
+        {
+          "numerator": -7,
+          "denominator": 8,
+          "expected": -1,
+          "actual": -1.375,
+          "status": "FAIL"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "code": 0,
+      "stdout": "{\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"content\":[{\"type\":\"text\",\"text\":\"{\\\"values\\\":[-3,3,0,8333,7500,750000,750001,128571245,0,-1]}\"}]}}\n",
+      "stderr": "",
+      "assertions": [
+        {
+          "numerator": -5,
+          "denominator": 2,
+          "expected": -3,
+          "actual": -3,
+          "status": "PASS"
+        },
+        {
+          "numerator": 5,
+          "denominator": 2,
+          "expected": 3,
+          "actual": 3,
+          "status": "PASS"
+        },
+        {
+          "numerator": 0,
+          "denominator": 11,
+          "expected": 0,
+          "actual": 0,
+          "status": "PASS"
+        },
+        {
+          "numerator": 25000000000,
+          "denominator": 3000000,
+          "expected": 8333,
+          "actual": 8333,
+          "status": "PASS"
+        },
+        {
+          "numerator": 15000000000,
+          "denominator": 2000000,
+          "expected": 7500,
+          "actual": 7500,
+          "status": "PASS"
+        },
+        {
+          "numerator": 750000000,
+          "denominator": 1000,
+          "expected": 750000,
+          "actual": 750000,
+          "status": "PASS"
+        },
+        {
+          "numerator": 1500001,
+          "denominator": 2,
+          "expected": 750001,
+          "actual": 750001,
+          "status": "PASS"
+        },
+        {
+          "numerator": 90000000000000,
+          "denominator": 700001,
+          "expected": 128571245,
+          "actual": 128571245,
+          "status": "PASS"
+        },
+        {
+          "numerator": 1,
+          "denominator": 7,
+          "expected": 0,
+          "actual": 0,
+          "status": "PASS"
+        },
+        {
+          "numerator": -7,
+          "denominator": 8,
+          "expected": -1,
+          "actual": -1,
+          "status": "PASS"
+        }
+      ]
+    }
+  ]
+}

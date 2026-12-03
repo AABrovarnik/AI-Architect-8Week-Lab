@@ -1,0 +1,3036 @@
+{
+  "frozen_utc": "2026-12-03T07:24:27.743Z",
+  "prediction_sha256": "0603f1b7657a642852bcfffd84b6e7636814fad7b4e51b1b0648cba2ee4d1d06",
+  "predictions": [
+    {
+      "basis": "baseline",
+      "month": "2025-12",
+      "stress": false,
+      "snapshot_sha256": "7c6efa4850e30d7d17eb44d7e5a2844731988486a03a0425cdcded6abd932808",
+      "snapshot_file_sha256": "1b813aaf332d0ed4681a2062441ef1e773697108ed57ca55bfb3c81469565982",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2025-12-01",
+          "end": "2025-12-31",
+          "as_of": "2025-12-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-20",
+                  "updated_at": "2025-12-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8144787,
+            "plan_minor": 13726800,
+            "forecast_low_minor": 11728493,
+            "forecast_base_minor": 12624420,
+            "forecast_high_minor": 13520346,
+            "variance_base_minor": -1102380,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3204501,
+            "plan_minor": 5356800,
+            "forecast_low_minor": 4614481,
+            "forecast_base_minor": 4966977,
+            "forecast_high_minor": 5319472,
+            "variance_base_minor": -389823,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 4550000,
+            "forecast_low_minor": 4550000,
+            "forecast_base_minor": 4550000,
+            "forecast_high_minor": 4550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2377111,
+            "plan_minor": 4017600,
+            "forecast_low_minor": 3423040,
+            "forecast_base_minor": 3684522,
+            "forecast_high_minor": 3946004,
+            "variance_base_minor": -333078,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1739149,
+            "plan_minor": 2845800,
+            "forecast_low_minor": 2504375,
+            "forecast_base_minor": 2695681,
+            "forecast_high_minor": 2886987,
+            "variance_base_minor": -150119,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 30497000,
+          "actual_minor": 15465548,
+          "forecast_low_minor": 26820389,
+          "forecast_base_minor": 28521600,
+          "forecast_high_minor": 30222809,
+          "variance_base_minor": -1975400
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-01",
+      "stress": false,
+      "snapshot_sha256": "88cc4a1644f3836e31c4ad27255c2aab298227e04cfa137e3b84633aa90a1a60",
+      "snapshot_file_sha256": "25f3aaca3356f7aae63158f94efe8d1e3f513f3d117d129e58726db0e6bfe29d",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-01-01",
+          "end": "2026-01-31",
+          "as_of": "2026-01-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-01-01",
+                  "covered_through": "2026-01-20",
+                  "updated_at": "2026-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8039335,
+            "plan_minor": 13726800,
+            "forecast_low_minor": 11576642,
+            "forecast_base_minor": 12460969,
+            "forecast_high_minor": 13345296,
+            "variance_base_minor": -1265831,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3193579,
+            "plan_minor": 5356800,
+            "forecast_low_minor": 4598754,
+            "forecast_base_minor": 4950047,
+            "forecast_high_minor": 5301341,
+            "variance_base_minor": -406753,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 4550000,
+            "forecast_low_minor": 4550000,
+            "forecast_base_minor": 4550000,
+            "forecast_high_minor": 4550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2399962,
+            "plan_minor": 4017600,
+            "forecast_low_minor": 3455945,
+            "forecast_base_minor": 3719941,
+            "forecast_high_minor": 3983937,
+            "variance_base_minor": -297659,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1706945,
+            "plan_minor": 2845800,
+            "forecast_low_minor": 2458001,
+            "forecast_base_minor": 2645765,
+            "forecast_high_minor": 2833529,
+            "variance_base_minor": -200035,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 30497000,
+          "actual_minor": 15339821,
+          "forecast_low_minor": 26639342,
+          "forecast_base_minor": 28326722,
+          "forecast_high_minor": 30014103,
+          "variance_base_minor": -2170278
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-02",
+      "stress": false,
+      "snapshot_sha256": "0efd111af83f67eea7a0f3de7d2864443403f81470143ce8cbbb9f89ddedbad1",
+      "snapshot_file_sha256": "ee95da4fa090943a4822007c85e910fba9ea9af6907aa116886c203a43dfada0",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-02-01",
+          "end": "2026-02-28",
+          "as_of": "2026-02-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-02-01",
+                  "covered_through": "2026-02-20",
+                  "updated_at": "2026-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8087477,
+            "plan_minor": 12398400,
+            "forecast_low_minor": 10675470,
+            "forecast_base_minor": 11322468,
+            "forecast_high_minor": 11969466,
+            "variance_base_minor": -1075932,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3170643,
+            "plan_minor": 4838400,
+            "forecast_low_minor": 4185249,
+            "forecast_base_minor": 4438900,
+            "forecast_high_minor": 4692552,
+            "variance_base_minor": -399500,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 4550000,
+            "forecast_low_minor": 4550000,
+            "forecast_base_minor": 4550000,
+            "forecast_high_minor": 4550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2406941,
+            "plan_minor": 3628800,
+            "forecast_low_minor": 3177162,
+            "forecast_base_minor": 3369717,
+            "forecast_high_minor": 3562273,
+            "variance_base_minor": -259083,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1716167,
+            "plan_minor": 2570400,
+            "forecast_low_minor": 2265340,
+            "forecast_base_minor": 2402634,
+            "forecast_high_minor": 2539927,
+            "variance_base_minor": -167766,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 27986000,
+          "actual_minor": 15381228,
+          "forecast_low_minor": 24853221,
+          "forecast_base_minor": 26083719,
+          "forecast_high_minor": 27314218,
+          "variance_base_minor": -1902281
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-03",
+      "stress": false,
+      "snapshot_sha256": "02bec0898591b64d58623961c3da6ae5adf310ed72483b0fa3f3c2d40094f7ca",
+      "snapshot_file_sha256": "19bc7f05eaddacc3c219de46d8faeae96866ae41b247f2b4b220e401a4dcd76e",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-03-01",
+          "end": "2026-03-31",
+          "as_of": "2026-03-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-03-01",
+                  "covered_through": "2026-03-20",
+                  "updated_at": "2026-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8165755,
+            "plan_minor": 13726800,
+            "forecast_low_minor": 11758687,
+            "forecast_base_minor": 12656920,
+            "forecast_high_minor": 13555153,
+            "variance_base_minor": -1069880,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3171843,
+            "plan_minor": 5356800,
+            "forecast_low_minor": 4567454,
+            "forecast_base_minor": 4916357,
+            "forecast_high_minor": 5265259,
+            "variance_base_minor": -440443,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 4550000,
+            "forecast_low_minor": 4550000,
+            "forecast_base_minor": 4550000,
+            "forecast_high_minor": 4550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2410092,
+            "plan_minor": 4017600,
+            "forecast_low_minor": 3470532,
+            "forecast_base_minor": 3735643,
+            "forecast_high_minor": 4000753,
+            "variance_base_minor": -281957,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1724833,
+            "plan_minor": 2845800,
+            "forecast_low_minor": 2483760,
+            "forecast_base_minor": 2673491,
+            "forecast_high_minor": 2863223,
+            "variance_base_minor": -172309,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 30497000,
+          "actual_minor": 15472523,
+          "forecast_low_minor": 26830433,
+          "forecast_base_minor": 28532411,
+          "forecast_high_minor": 30234388,
+          "variance_base_minor": -1964589
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-04",
+      "stress": true,
+      "snapshot_sha256": "6fba7bde7909e2b16ee6c7bf169b68414069c2d2546215c2a8a9f41ae783d033",
+      "snapshot_file_sha256": "a1640657a8018d072463b98d6bba81b6963b5c6dc2e7b12c302b2611fa52b8d2",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-04-01",
+          "end": "2026-04-30",
+          "as_of": "2026-04-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-04-01",
+                  "covered_through": "2026-04-20",
+                  "updated_at": "2026-04-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8174661,
+            "plan_minor": 13284000,
+            "forecast_low_minor": 11444525,
+            "forecast_base_minor": 12261992,
+            "forecast_high_minor": 13079458,
+            "variance_base_minor": -1022008,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3186350,
+            "plan_minor": 5184000,
+            "forecast_low_minor": 4460890,
+            "forecast_base_minor": 4779525,
+            "forecast_high_minor": 5098160,
+            "variance_base_minor": -404475,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 2550000,
+            "forecast_low_minor": 2550000,
+            "forecast_base_minor": 2550000,
+            "forecast_high_minor": 2550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2423169,
+            "plan_minor": 3888000,
+            "forecast_low_minor": 3392437,
+            "forecast_base_minor": 3634754,
+            "forecast_high_minor": 3877070,
+            "variance_base_minor": -253246,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1698873,
+            "plan_minor": 2754000,
+            "forecast_low_minor": 2378422,
+            "forecast_base_minor": 2548310,
+            "forecast_high_minor": 2718197,
+            "variance_base_minor": -205690,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 27660000,
+          "actual_minor": 15483053,
+          "forecast_low_minor": 24226274,
+          "forecast_base_minor": 25774581,
+          "forecast_high_minor": 27322885,
+          "variance_base_minor": -1885419
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-05",
+      "stress": false,
+      "snapshot_sha256": "5ca98a178f951723f7101173e3ba1b08bc0e9354dc86c80d8ff879f9510bc7c7",
+      "snapshot_file_sha256": "b231f2911591f2ef2a1841b1d38586e227e26b5bf8c414b174dc977452b962f3",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-05-01",
+          "end": "2026-05-31",
+          "as_of": "2026-05-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-05-01",
+                  "covered_through": "2026-05-20",
+                  "updated_at": "2026-05-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8303084,
+            "plan_minor": 13726800,
+            "forecast_low_minor": 11956441,
+            "forecast_base_minor": 12869780,
+            "forecast_high_minor": 13783119,
+            "variance_base_minor": -857020,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3204535,
+            "plan_minor": 5356800,
+            "forecast_low_minor": 4614530,
+            "forecast_base_minor": 4967029,
+            "forecast_high_minor": 5319528,
+            "variance_base_minor": -389771,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 2550000,
+            "forecast_low_minor": 2550000,
+            "forecast_base_minor": 2550000,
+            "forecast_high_minor": 2550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2384618,
+            "plan_minor": 4017600,
+            "forecast_low_minor": 3433850,
+            "forecast_base_minor": 3696158,
+            "forecast_high_minor": 3958466,
+            "variance_base_minor": -321442,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1701112,
+            "plan_minor": 2845800,
+            "forecast_low_minor": 2449601,
+            "forecast_base_minor": 2636724,
+            "forecast_high_minor": 2823846,
+            "variance_base_minor": -209076,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 28497000,
+          "actual_minor": 15593349,
+          "forecast_low_minor": 25004422,
+          "forecast_base_minor": 26719691,
+          "forecast_high_minor": 28434959,
+          "variance_base_minor": -1777309
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-06",
+      "stress": false,
+      "snapshot_sha256": "491c74134e4b4cf3cc639a5d38fc8d93b4368141186aa6a9f64465555322718a",
+      "snapshot_file_sha256": "33904f1d84186246c854fd64640d62e7aad2ed7359380980a7fcb8ac7d32373b",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-06-01",
+          "end": "2026-06-30",
+          "as_of": "2026-06-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-06-01",
+                  "covered_through": "2026-06-20",
+                  "updated_at": "2026-06-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8356376,
+            "plan_minor": 13284000,
+            "forecast_low_minor": 11698926,
+            "forecast_base_minor": 12534564,
+            "forecast_high_minor": 13370202,
+            "variance_base_minor": -749436,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3237534,
+            "plan_minor": 5184000,
+            "forecast_low_minor": 4532548,
+            "forecast_base_minor": 4856301,
+            "forecast_high_minor": 5180054,
+            "variance_base_minor": -327699,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 2550000,
+            "forecast_low_minor": 2550000,
+            "forecast_base_minor": 2550000,
+            "forecast_high_minor": 2550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 3798876,
+            "plan_minor": 3888000,
+            "forecast_low_minor": 5318426,
+            "forecast_base_minor": 5698314,
+            "forecast_high_minor": 6078202,
+            "variance_base_minor": 1810314,
+            "risk": "over_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1698239,
+            "plan_minor": 2754000,
+            "forecast_low_minor": 2377535,
+            "forecast_base_minor": 2547359,
+            "forecast_high_minor": 2717182,
+            "variance_base_minor": -206641,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 27660000,
+          "actual_minor": 17091025,
+          "forecast_low_minor": 26477435,
+          "forecast_base_minor": 28186538,
+          "forecast_high_minor": 29895640,
+          "variance_base_minor": 526538
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-07",
+      "stress": false,
+      "snapshot_sha256": "4032be02c680fd68329c87f449fa4bc9d0573045fdb4f7fdd417e9f0764c3a98",
+      "snapshot_file_sha256": "3159becf82593872a1c5b356413604099870a9a45f9594400260e20c775a8747",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-07-01",
+          "end": "2026-07-31",
+          "as_of": "2026-07-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-07-01",
+                  "covered_through": "2026-07-20",
+                  "updated_at": "2026-07-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8307283,
+            "plan_minor": 13726800,
+            "forecast_low_minor": 11962488,
+            "forecast_base_minor": 12876289,
+            "forecast_high_minor": 13790090,
+            "variance_base_minor": -850511,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3220640,
+            "plan_minor": 5356800,
+            "forecast_low_minor": 4637722,
+            "forecast_base_minor": 4991992,
+            "forecast_high_minor": 5346262,
+            "variance_base_minor": -364808,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 2550000,
+            "forecast_low_minor": 2550000,
+            "forecast_base_minor": 2550000,
+            "forecast_high_minor": 2550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 3770981,
+            "plan_minor": 4017600,
+            "forecast_low_minor": 5430213,
+            "forecast_base_minor": 5845021,
+            "forecast_high_minor": 6259828,
+            "variance_base_minor": 1827421,
+            "risk": "over_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1700138,
+            "plan_minor": 2845800,
+            "forecast_low_minor": 2448199,
+            "forecast_base_minor": 2635214,
+            "forecast_high_minor": 2822229,
+            "variance_base_minor": -210586,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 28497000,
+          "actual_minor": 16999042,
+          "forecast_low_minor": 27028622,
+          "forecast_base_minor": 28898516,
+          "forecast_high_minor": 30768409,
+          "variance_base_minor": 401516
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-08",
+      "stress": true,
+      "snapshot_sha256": "cfacaa356c26ef9fb29cae59e68460383c1425b94c3d2158f6aab1056ba0f124",
+      "snapshot_file_sha256": "fb260d208de4c3daf3bde9b048352e40adbac3fdf5ef679a19ca3e7bab0c8796",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-08-01",
+          "end": "2026-08-31",
+          "as_of": "2026-08-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-08-01",
+                  "covered_through": "2026-08-20",
+                  "updated_at": "2026-08-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8198027,
+            "plan_minor": 13726800,
+            "forecast_low_minor": 11805159,
+            "forecast_base_minor": 12706942,
+            "forecast_high_minor": 13608725,
+            "variance_base_minor": -1019858,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3166465,
+            "plan_minor": 5356800,
+            "forecast_low_minor": 4559710,
+            "forecast_base_minor": 4908021,
+            "forecast_high_minor": 5256332,
+            "variance_base_minor": -448779,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 2550000,
+            "forecast_low_minor": 2550000,
+            "forecast_base_minor": 2550000,
+            "forecast_high_minor": 2550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2384934,
+            "plan_minor": 4017600,
+            "forecast_low_minor": 3434305,
+            "forecast_base_minor": 3696648,
+            "forecast_high_minor": 3958990,
+            "variance_base_minor": -320952,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1686080,
+            "plan_minor": 2845800,
+            "forecast_low_minor": 2427955,
+            "forecast_base_minor": 2613424,
+            "forecast_high_minor": 2798893,
+            "variance_base_minor": -232376,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 28497000,
+          "actual_minor": 15435506,
+          "forecast_low_minor": 24777129,
+          "forecast_base_minor": 26475035,
+          "forecast_high_minor": 28172940,
+          "variance_base_minor": -2021965
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-09",
+      "stress": true,
+      "snapshot_sha256": "791ff24c6bf7c1dedd479239f81aa55edd25bd17d0806d9c6001890f3ccf75f5",
+      "snapshot_file_sha256": "a5a2a18a155e564974ba6c15f7e688e7b7d05e6c479593efb8785b87f28f3727",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-09-01",
+          "end": "2026-09-30",
+          "as_of": "2026-09-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-09-01",
+                  "covered_through": "2026-09-20",
+                  "updated_at": "2026-09-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8282451,
+            "plan_minor": 13284000,
+            "forecast_low_minor": 11595431,
+            "forecast_base_minor": 12423677,
+            "forecast_high_minor": 13251922,
+            "variance_base_minor": -860323,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3260016,
+            "plan_minor": 5184000,
+            "forecast_low_minor": 4564022,
+            "forecast_base_minor": 4890024,
+            "forecast_high_minor": 5216026,
+            "variance_base_minor": -293976,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 2550000,
+            "forecast_low_minor": 2550000,
+            "forecast_base_minor": 2550000,
+            "forecast_high_minor": 2550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2433279,
+            "plan_minor": 3888000,
+            "forecast_low_minor": 3406591,
+            "forecast_base_minor": 3649919,
+            "forecast_high_minor": 3893246,
+            "variance_base_minor": -238081,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1707884,
+            "plan_minor": 2754000,
+            "forecast_low_minor": 2391038,
+            "forecast_base_minor": 2561826,
+            "forecast_high_minor": 2732614,
+            "variance_base_minor": -192174,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 27660000,
+          "actual_minor": 15683630,
+          "forecast_low_minor": 24507082,
+          "forecast_base_minor": 26075446,
+          "forecast_high_minor": 27643808,
+          "variance_base_minor": -1584554
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-10",
+      "stress": false,
+      "snapshot_sha256": "bf9db1baefad6bf05fd3860f4465555321ddc4c87caf7d382308809f0ad858ff",
+      "snapshot_file_sha256": "21b1438fd5a151496f76ca086fe6a998175f3be03bf12c4510f8987ec4bdeb42",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-10-01",
+          "end": "2026-10-31",
+          "as_of": "2026-10-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-10-01",
+                  "covered_through": "2026-10-20",
+                  "updated_at": "2026-10-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8304327,
+            "plan_minor": 13726800,
+            "forecast_low_minor": 11958231,
+            "forecast_base_minor": 12871707,
+            "forecast_high_minor": 13785183,
+            "variance_base_minor": -855093,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3219172,
+            "plan_minor": 5356800,
+            "forecast_low_minor": 4635608,
+            "forecast_base_minor": 4989717,
+            "forecast_high_minor": 5343826,
+            "variance_base_minor": -367083,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 4550000,
+            "forecast_low_minor": 4550000,
+            "forecast_base_minor": 4550000,
+            "forecast_high_minor": 4550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2417998,
+            "plan_minor": 4017600,
+            "forecast_low_minor": 3481917,
+            "forecast_base_minor": 3747897,
+            "forecast_high_minor": 4013877,
+            "variance_base_minor": -269703,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1716894,
+            "plan_minor": 2845800,
+            "forecast_low_minor": 2472327,
+            "forecast_base_minor": 2661186,
+            "forecast_high_minor": 2850044,
+            "variance_base_minor": -184614,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 30497000,
+          "actual_minor": 15658391,
+          "forecast_low_minor": 27098083,
+          "forecast_base_minor": 28820507,
+          "forecast_high_minor": 30542930,
+          "variance_base_minor": -1676493
+        }
+      }
+    },
+    {
+      "basis": "baseline",
+      "month": "2026-11",
+      "stress": false,
+      "snapshot_sha256": "8ebe15dbf4217594d028abd830edcfb8c89e7b45cd829c88c56f3bf070923a79",
+      "snapshot_file_sha256": "632d24ad95d73ffaad44a7249ab6976ec4ee47e891772ae51b33167b731465e5",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 8059616,
+            "plan_minor": 13284000,
+            "forecast_low_minor": 11283462,
+            "forecast_base_minor": 12089424,
+            "forecast_high_minor": 12895386,
+            "variance_base_minor": -1194576,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 3227519,
+            "plan_minor": 5184000,
+            "forecast_low_minor": 4518527,
+            "forecast_base_minor": 4841279,
+            "forecast_high_minor": 5164030,
+            "variance_base_minor": -342721,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 4550000,
+            "forecast_low_minor": 4550000,
+            "forecast_base_minor": 4550000,
+            "forecast_high_minor": 4550000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 2380023,
+            "plan_minor": 3888000,
+            "forecast_low_minor": 3332032,
+            "forecast_base_minor": 3570035,
+            "forecast_high_minor": 3808037,
+            "variance_base_minor": -317965,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1718213,
+            "plan_minor": 2754000,
+            "forecast_low_minor": 2405498,
+            "forecast_base_minor": 2577320,
+            "forecast_high_minor": 2749141,
+            "variance_base_minor": -176680,
+            "risk": "within_budget",
+            "method": "variable"
+          }
+        ],
+        "totals": {
+          "plan_minor": 29660000,
+          "actual_minor": 15385371,
+          "forecast_low_minor": 26089519,
+          "forecast_base_minor": 27628058,
+          "forecast_high_minor": 29166594,
+          "variance_base_minor": -2031942
+        }
+      }
+    },
+    {
+      "basis": "fresh",
+      "month": "2027-01",
+      "stress": false,
+      "snapshot_sha256": "b609dcc46d64157026c70a3bdf26ab80af6e440586f105ad4cdf3073a1366f05",
+      "snapshot_file_sha256": "0beeca46ea7b09efd8005a0694330a4b3e5ea77abc832bc8fb93a669d0e8248f",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2027-01-01",
+          "end": "2027-01-31",
+          "as_of": "2027-01-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2027-01-01",
+                  "covered_through": "2027-01-20",
+                  "updated_at": "2027-01-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 5307663,
+            "plan_minor": 8363800,
+            "forecast_low_minor": 7643035,
+            "forecast_base_minor": 8226878,
+            "forecast_high_minor": 8810721,
+            "variance_base_minor": -136922,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 2716959,
+            "plan_minor": 4333800,
+            "forecast_low_minor": 3912421,
+            "forecast_base_minor": 4211286,
+            "forecast_high_minor": 4510152,
+            "variance_base_minor": -122514,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 1060000,
+            "forecast_low_minor": 1060000,
+            "forecast_base_minor": 1060000,
+            "forecast_high_minor": 1060000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 1871760,
+            "plan_minor": 3093800,
+            "forecast_low_minor": 2695334,
+            "forecast_base_minor": 2901228,
+            "forecast_high_minor": 3107122,
+            "variance_base_minor": -192572,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1439497,
+            "plan_minor": 2239800,
+            "forecast_low_minor": 1984876,
+            "forecast_base_minor": 2121220,
+            "forecast_high_minor": 2257565,
+            "variance_base_minor": -118580,
+            "risk": "within_budget",
+            "method": "mixed"
+          }
+        ],
+        "totals": {
+          "plan_minor": 19091200,
+          "actual_minor": 11335879,
+          "forecast_low_minor": 17295666,
+          "forecast_base_minor": 18520612,
+          "forecast_high_minor": 19745560,
+          "variance_base_minor": -570588
+        }
+      }
+    },
+    {
+      "basis": "fresh",
+      "month": "2027-02",
+      "stress": true,
+      "snapshot_sha256": "7a2765a43da1f5f56e2fdc1dafe96da781b6437e10c9dd8487ebd6ca190fb857",
+      "snapshot_file_sha256": "cab9e9514c2b3eae1c70941d454ee1ebb93bf19f189ac5356798de6854bcc7cf",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2027-02-01",
+          "end": "2027-02-28",
+          "as_of": "2027-02-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2027-02-01",
+                  "covered_through": "2027-02-20",
+                  "updated_at": "2027-02-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 5330887,
+            "plan_minor": 7554400,
+            "forecast_low_minor": 7036771,
+            "forecast_base_minor": 7463242,
+            "forecast_high_minor": 7889713,
+            "variance_base_minor": -91158,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 2597969,
+            "plan_minor": 3914400,
+            "forecast_low_minor": 3429319,
+            "forecast_base_minor": 3637157,
+            "forecast_high_minor": 3844994,
+            "variance_base_minor": -277243,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 1060000,
+            "forecast_low_minor": 1060000,
+            "forecast_base_minor": 1060000,
+            "forecast_high_minor": 1060000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 1916999,
+            "plan_minor": 2794400,
+            "forecast_low_minor": 2530439,
+            "forecast_base_minor": 2683799,
+            "forecast_high_minor": 2837159,
+            "variance_base_minor": -110601,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1451458,
+            "plan_minor": 2042400,
+            "forecast_low_minor": 1851925,
+            "forecast_base_minor": 1952041,
+            "forecast_high_minor": 2052158,
+            "variance_base_minor": -90359,
+            "risk": "within_budget",
+            "method": "mixed"
+          }
+        ],
+        "totals": {
+          "plan_minor": 17365600,
+          "actual_minor": 11297313,
+          "forecast_low_minor": 15908454,
+          "forecast_base_minor": 16796239,
+          "forecast_high_minor": 17684024,
+          "variance_base_minor": -569361
+        }
+      }
+    },
+    {
+      "basis": "fresh",
+      "month": "2027-03",
+      "stress": true,
+      "snapshot_sha256": "393177c75e134c87f2f6dfd93e693279117f301b721685411704bae1fb9321f6",
+      "snapshot_file_sha256": "2ba6e65db47e7dddc97895dee99187f77e7b081490ff92abbc49bf76cf4561a4",
+      "prediction": {
+        "schema_version": "1.1",
+        "status": "ok",
+        "period": {
+          "start": "2027-03-01",
+          "end": "2027-03-31",
+          "as_of": "2027-03-20"
+        },
+        "scope": {
+          "family_id": "F1",
+          "kind": "family",
+          "member_ids": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5"
+          ]
+        },
+        "coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash",
+            "M2-bank",
+            "M2-cash",
+            "M3-bank",
+            "M3-cash",
+            "M4-bank",
+            "M4-cash",
+            "M5-bank",
+            "M5-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M2",
+              "accounts": [
+                {
+                  "account_id": "M2-bank",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M2-cash",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M3",
+              "accounts": [
+                {
+                  "account_id": "M3-bank",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M3-cash",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M4",
+              "accounts": [
+                {
+                  "account_id": "M4-bank",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M4-cash",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            },
+            {
+              "member_id": "M5",
+              "accounts": [
+                {
+                  "account_id": "M5-bank",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                },
+                {
+                  "account_id": "M5-cash",
+                  "covered_from": "2027-03-01",
+                  "covered_through": "2027-03-20",
+                  "updated_at": "2027-03-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "currency": "RUB",
+        "calculation_status": "unverified",
+        "rows": [
+          {
+            "category_id": "food",
+            "actual_minor": 5321939,
+            "plan_minor": 8363800,
+            "forecast_low_minor": 7663592,
+            "forecast_base_minor": 8249005,
+            "forecast_high_minor": 8834419,
+            "variance_base_minor": -114795,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "transport",
+            "actual_minor": 2714805,
+            "plan_minor": 4333800,
+            "forecast_low_minor": 3909319,
+            "forecast_base_minor": 4207948,
+            "forecast_high_minor": 4506576,
+            "variance_base_minor": -125852,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "utilities",
+            "actual_minor": 0,
+            "plan_minor": 1060000,
+            "forecast_low_minor": 1060000,
+            "forecast_base_minor": 1060000,
+            "forecast_high_minor": 1060000,
+            "variance_base_minor": 0,
+            "risk": "within_budget",
+            "method": "fixed"
+          },
+          {
+            "category_id": "leisure",
+            "actual_minor": 1897365,
+            "plan_minor": 3093800,
+            "forecast_low_minor": 2732206,
+            "forecast_base_minor": 2940916,
+            "forecast_high_minor": 3149626,
+            "variance_base_minor": -152884,
+            "risk": "within_budget",
+            "method": "variable"
+          },
+          {
+            "category_id": "other",
+            "actual_minor": 1438488,
+            "plan_minor": 2239800,
+            "forecast_low_minor": 1983423,
+            "forecast_base_minor": 2119656,
+            "forecast_high_minor": 2255890,
+            "variance_base_minor": -120144,
+            "risk": "within_budget",
+            "method": "mixed"
+          }
+        ],
+        "totals": {
+          "plan_minor": 19091200,
+          "actual_minor": 11372597,
+          "forecast_low_minor": 17348540,
+          "forecast_base_minor": 18577525,
+          "forecast_high_minor": 19806511,
+          "variance_base_minor": -513675
+        }
+      }
+    }
+  ]
+}

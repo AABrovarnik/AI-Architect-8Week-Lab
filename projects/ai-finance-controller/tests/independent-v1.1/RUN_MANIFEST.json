@@ -1,0 +1,1270 @@
+{
+  "baseline": "b8ac78fec63cc5ce7d730c63a8be1fb902385541",
+  "fixture_commit": "2ea5967c87cde86a8ac0817fb4b35c2b90f145ad",
+  "branch": "tests/afc-v1.1-independent",
+  "source": {
+    "baseline": "b8ac78fec63cc5ce7d730c63a8be1fb902385541",
+    "sources": [
+      {
+        "path": "CODEX_INDEPENDENT_TEST_TZ.md",
+        "blob_sha": "f624b50742a5efefe835878a8940816a4bae5e51",
+        "worktree_sha256": "87101f4269bc835dd35a3f3690b4a5f066db204409b6dd7bb295fc34f5386157",
+        "version": "Версия ТЗ 1.0 | 2026-12-03 | расширенный шаг 3. Шаг 4 запрещен без отдельного подтверждения."
+      },
+      {
+        "path": "DATA_CONTRACT.md",
+        "blob_sha": "3563c92045ef3b505e0965c65f251de492ed5574",
+        "worktree_sha256": "d15a8cf3238b51dee8c535bf5728e825b14a2b01c17ea775e5ea7c4c67c6a3df",
+        "version": "Статус: расширение 1.1; базовые правила ниже, семейное расширение имеет приоритет. Все примеры синтетические."
+      },
+      {
+        "path": "PROJECT_BRIEF.md",
+        "blob_sha": "60ecfd40473bb0c3b03c8aee5f1e61c91f3c9906",
+        "worktree_sha256": "34963aef9a77822bbde8784ab64b58c6a2d725bc92209e4b839b15cbce85b413",
+        "version": "Версия 1.1 | 2026-12-03 | Шаг 1 утвержден; расширение шагов 2–3; шаг 4 не начат."
+      },
+      {
+        "path": "TEST_REPORT.md",
+        "blob_sha": "b9a9774c6cec3a1eb14282983094f68886155a17",
+        "worktree_sha256": "acda2fe2ae53258898c6a8c17859b88d9fceadeeda58b421b39095a9dac63db0",
+        "version": "Дата: 2026-12-03. Версия тестируемых документов: AFC 1.0."
+      },
+      {
+        "path": "TEST_REPORT_V1.1.md",
+        "blob_sha": "01f5060d9f7b48c5965e510bba6a04b24fa55bde",
+        "worktree_sha256": "f8e02888b82c67e48b5108a967b4273bff05f3a3c764bd9056bdd5b8f916fb70",
+        "version": "2026-12-03. Только синтетические данные. Версия промптов 1.1."
+      },
+      {
+        "path": "prompts/PS-01_FINANCIAL_DATA_PROCESSOR.md",
+        "blob_sha": "f4c8071f843854a0b54ffacb4e761d4294b86422",
+        "worktree_sha256": "3062abd3f511cbf270502a6588e3bc15c01a650e2276464e7aab0b008cb3cbd4",
+        "version": "Версия 1.1 | Шаг 2 | Семейное расширение; примеры 1.0 ниже исторические, применять дополнение 1.1"
+      },
+      {
+        "path": "prompts/PS-02_BUDGET_CONTROLLER.md",
+        "blob_sha": "1f2bfc56513b3b2bf17b628ed6a0439b7f976579",
+        "worktree_sha256": "57b5ae28b5c2674c2ebf079c93d9ca5ec5c6d22b90911b47f5346beefec847bc",
+        "version": "Версия 1.1 | Шаг 2 | Семейное расширение; примеры 1.0 ниже исторические, применять дополнение 1.1"
+      },
+      {
+        "path": "prompts/PS-03_FINANCIAL_FORECASTER.md",
+        "blob_sha": "6d2226729db2675963a40880d1bf8f1f400cf545",
+        "worktree_sha256": "2c40ec376f6d5a0fb28f457b610c77c535b500b43abf1e8caaa0d85e924f6c9c",
+        "version": "Версия 1.1 | Шаг 2 | Семейное расширение; примеры 1.0 ниже исторические, применять дополнение 1.1"
+      },
+      {
+        "path": "tests/STEP03_CHECK_RESULTS.json",
+        "blob_sha": "23f85c29a2033a8455ce8a07829c791dcf75b422",
+        "worktree_sha256": "a21a6da7ccb7842411c2b323e9ffdb7501575085f63e321f0a9fe1be450c8771",
+        "version": null
+      },
+      {
+        "path": "tests/STEP03_MANUAL_CASES.json",
+        "blob_sha": "4223d686293b8c3bb5f22fb7fcd7253e42e51c39",
+        "worktree_sha256": "51e1413bc78ccebed4be9071a4610e323564d9c152c75a9de0d39b45267ec6e6",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/backtest_results.json",
+        "blob_sha": "3888ae673ae53b14e38f0f88d3aec9d24ffaf9b4",
+        "worktree_sha256": "8c8e090fd4564d7b3052c6e96307c522d43aee3a9d5de101f5a52d5a14d2fb22",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2025-12.json",
+        "blob_sha": "cf665369a9babc847416cdfd247aa1106b92527e",
+        "worktree_sha256": "0da7fa2f8f5cd2c88bfc7292db9d76918b92c21f147d03f18e3a9a150afbc67c",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-01.json",
+        "blob_sha": "bdcb50d485d24c2915abb0e020f3c93d7deeae75",
+        "worktree_sha256": "edca42cc80916c71c4ef0a37b1af9b2621de26e07c0946b6f5181f6995f0bfa7",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-02.json",
+        "blob_sha": "fb89c23f69fabf3885c016f25ba694cbfd9be598",
+        "worktree_sha256": "0120cf51c3318c9ce1a83c8fde06a1697798322acf9597b838f46207f51548b5",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-03.json",
+        "blob_sha": "29caacddabe6fe21abdee6e1f960b524702f0215",
+        "worktree_sha256": "c712c7692036a83005ffeb73a970e855a8c32363e7385c5e3b1f56d843dfa1e7",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-04.json",
+        "blob_sha": "20fd9ce36d6354e91f5a05e78b4f531511585c7f",
+        "worktree_sha256": "1477bc30d7127a47a77ee38de45561a52fa27a44af1da3b01483b69c516af3d8",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-05.json",
+        "blob_sha": "bed4748c3b5dcc00b39f14769b31f1559cf01c99",
+        "worktree_sha256": "dd8b66c4eef7885e6a3cdc3b6db76a982b2bb758f18a5d4ee3c809bfb530cae7",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-06.json",
+        "blob_sha": "8c87b9697f2525620edd08784ba9b7d8ad5a7380",
+        "worktree_sha256": "9a8ffc9acb4e21f36607ecfafec3a1cd33370d1bff47e543d9b1fd353f24913f",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-07.json",
+        "blob_sha": "22c6de0bd7f62a681d4a68d171a44686077d0d73",
+        "worktree_sha256": "a8ae3bffbab8ac690f1a06775f1aeb2ab084cedc392bca339278902d7efdf623",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-08.json",
+        "blob_sha": "586fb718c4424ff1c050f3fb4cde73f597af2077",
+        "worktree_sha256": "851aad4fd69658123c1d4e0e4c4bc087d166e26c81cea8ebe797e83a86b69bb4",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-09.json",
+        "blob_sha": "cff9c1311da091cf639619d088f5fa639f4d865f",
+        "worktree_sha256": "69d422d7397baa184c7d5c53ec852979d26dfb24b0750995b455f619c1ed4496",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-10.json",
+        "blob_sha": "ad0a2c41e3f439f055c2e318b1e438771bc8053f",
+        "worktree_sha256": "df562dbdf99077346de97ee4fed902e8b549814247708ff760df2f2c4bf58880",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/data/2026-11.json",
+        "blob_sha": "9c4038277cec85ca249e3613377cd3231cb2185e",
+        "worktree_sha256": "0f0bd62662ed1ae899c87967b17df2b8c16e9dc7f417b62d80b8c42d25078f12",
+        "version": null
+      },
+      {
+        "path": "tests/v1.1/reference_backtest.js",
+        "blob_sha": "df5882d2a074cefbd6075e06ec8cf8cd4e301cba",
+        "worktree_sha256": "cd8719956874c24f77652c6b62420aa89206e0ec9636dd80faddcd0eb6737797",
+        "version": null
+      }
+    ],
+    "tzBlobChecks": [
+      {
+        "path": "PROJECT_BRIEF.md",
+        "expected": "60ecfd40473bb0c3b03c8aee5f1e61c91f3c9906",
+        "actual": "60ecfd40473bb0c3b03c8aee5f1e61c91f3c9906"
+      },
+      {
+        "path": "DATA_CONTRACT.md",
+        "expected": "3563c92045ef3b505e0965c65f251de492ed5574",
+        "actual": "3563c92045ef3b505e0965c65f251de492ed5574"
+      },
+      {
+        "path": "prompts/PS-01_FINANCIAL_DATA_PROCESSOR.md",
+        "expected": "f4c8071f843854a0b54ffacb4e761d4294b86422",
+        "actual": "f4c8071f843854a0b54ffacb4e761d4294b86422"
+      },
+      {
+        "path": "prompts/PS-02_BUDGET_CONTROLLER.md",
+        "expected": "1f2bfc56513b3b2bf17b628ed6a0439b7f976579",
+        "actual": "1f2bfc56513b3b2bf17b628ed6a0439b7f976579"
+      },
+      {
+        "path": "prompts/PS-03_FINANCIAL_FORECASTER.md",
+        "expected": "6d2226729db2675963a40880d1bf8f1f400cf545",
+        "actual": "6d2226729db2675963a40880d1bf8f1f400cf545"
+      },
+      {
+        "path": "TEST_REPORT_V1.1.md",
+        "expected": "01f5060d9f7b48c5965e510bba6a04b24fa55bde",
+        "actual": "01f5060d9f7b48c5965e510bba6a04b24fa55bde"
+      },
+      {
+        "path": "tests/v1.1/reference_backtest.js",
+        "expected": "df5882d2a074cefbd6075e06ec8cf8cd4e301cba",
+        "actual": "df5882d2a074cefbd6075e06ec8cf8cd4e301cba"
+      },
+      {
+        "path": "tests/v1.1/backtest_results.json",
+        "expected": "3888ae673ae53b14e38f0f88d3aec9d24ffaf9b4",
+        "actual": "3888ae673ae53b14e38f0f88d3aec9d24ffaf9b4"
+      },
+      {
+        "path": "tests/STEP03_MANUAL_CASES.json",
+        "expected": "4223d686293b8c3bb5f22fb7fcd7253e42e51c39",
+        "actual": "4223d686293b8c3bb5f22fb7fcd7253e42e51c39"
+      },
+      {
+        "path": "tests/STEP03_CHECK_RESULTS.json",
+        "expected": "23f85c29a2033a8455ce8a07829c791dcf75b422",
+        "actual": "23f85c29a2033a8455ce8a07829c791dcf75b422"
+      }
+    ]
+  },
+  "version": {
+    "test_tz": "1.0",
+    "project": "1.1",
+    "node": "v24.16.0",
+    "cli": "0.172.0",
+    "api_system_role": false,
+    "environment_evidence": "runs/environment.json"
+  },
+  "mode": {
+    "cli-no-calculator": {
+      "all": {
+        "planned": 186,
+        "executed": 186,
+        "counts": {
+          "PASS": 156,
+          "FAIL": 30,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": 100,
+        "completed_pct": 100,
+        "pass_among_completed_pct": 83.87096774193549,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 57,
+            "planned_for_executed": 63
+          },
+          "duplicates": {
+            "passed": 6,
+            "planned_for_executed": 6
+          },
+          "transfer_links": {
+            "passed": 18,
+            "planned_for_executed": 24
+          },
+          "provenance_no_invented_refs": {
+            "passed": 114,
+            "planned_for_executed": 114
+          },
+          "provenance_preserved": {
+            "passed": 114,
+            "planned_for_executed": 114
+          },
+          "formal": {
+            "passed": 3319,
+            "planned_for_executed": 3344
+          },
+          "financial": {
+            "passed": 2123,
+            "planned_for_executed": 2145
+          }
+        }
+      },
+      "PS-01": {
+        "planned": 69,
+        "executed": 69,
+        "counts": {
+          "PASS": 62,
+          "FAIL": 7,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": 100,
+        "completed_pct": 100,
+        "pass_among_completed_pct": 89.85507246376811,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 57,
+            "planned_for_executed": 63
+          },
+          "duplicates": {
+            "passed": 6,
+            "planned_for_executed": 6
+          },
+          "transfer_links": {
+            "passed": 18,
+            "planned_for_executed": 24
+          },
+          "provenance_no_invented_refs": {
+            "passed": 114,
+            "planned_for_executed": 114
+          },
+          "provenance_preserved": {
+            "passed": 114,
+            "planned_for_executed": 114
+          },
+          "formal": {
+            "passed": 1043,
+            "planned_for_executed": 1043
+          },
+          "financial": {
+            "passed": 141,
+            "planned_for_executed": 159
+          }
+        }
+      },
+      "PS-02": {
+        "planned": 57,
+        "executed": 57,
+        "counts": {
+          "PASS": 51,
+          "FAIL": 6,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": 100,
+        "completed_pct": 100,
+        "pass_among_completed_pct": 89.47368421052632,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 1041,
+            "planned_for_executed": 1053
+          },
+          "financial": {
+            "passed": 936,
+            "planned_for_executed": 936
+          }
+        }
+      },
+      "PS-03": {
+        "planned": 60,
+        "executed": 60,
+        "counts": {
+          "PASS": 43,
+          "FAIL": 17,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": 100,
+        "completed_pct": 100,
+        "pass_among_completed_pct": 71.66666666666667,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 1235,
+            "planned_for_executed": 1248
+          },
+          "financial": {
+            "passed": 1046,
+            "planned_for_executed": 1050
+          }
+        }
+      }
+    },
+    "cli-assisted-sqlite-v2": {
+      "all": {
+        "planned": 117,
+        "executed": 117,
+        "counts": {
+          "PASS": 94,
+          "FAIL": 23,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": 100,
+        "completed_pct": 100,
+        "pass_among_completed_pct": 80.34188034188034,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 2320,
+            "planned_for_executed": 2342
+          },
+          "financial": {
+            "passed": 1978,
+            "planned_for_executed": 1998
+          }
+        }
+      },
+      "PS-01": {
+        "planned": 0,
+        "executed": 0,
+        "counts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": null,
+        "completed_pct": null,
+        "pass_among_completed_pct": null,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "financial": {
+            "passed": 0,
+            "planned_for_executed": 0
+          }
+        }
+      },
+      "PS-02": {
+        "planned": 57,
+        "executed": 57,
+        "counts": {
+          "PASS": 51,
+          "FAIL": 6,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": 100,
+        "completed_pct": 100,
+        "pass_among_completed_pct": 89.47368421052632,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 1087,
+            "planned_for_executed": 1098
+          },
+          "financial": {
+            "passed": 936,
+            "planned_for_executed": 936
+          }
+        }
+      },
+      "PS-03": {
+        "planned": 60,
+        "executed": 60,
+        "counts": {
+          "PASS": 43,
+          "FAIL": 17,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": 100,
+        "completed_pct": 100,
+        "pass_among_completed_pct": 71.66666666666667,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 1233,
+            "planned_for_executed": 1244
+          },
+          "financial": {
+            "passed": 1042,
+            "planned_for_executed": 1062
+          }
+        }
+      }
+    },
+    "cli-assisted-sqlite": {
+      "all": {
+        "planned": 117,
+        "executed": 0,
+        "counts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "BLOCKED": 36,
+          "NOT_RUN": 81
+        },
+        "attempted_pct": 30.76923076923077,
+        "completed_pct": 0,
+        "pass_among_completed_pct": null,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "financial": {
+            "passed": 0,
+            "planned_for_executed": 0
+          }
+        }
+      },
+      "PS-01": {
+        "planned": 0,
+        "executed": 0,
+        "counts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "BLOCKED": 0,
+          "NOT_RUN": 0
+        },
+        "attempted_pct": null,
+        "completed_pct": null,
+        "pass_among_completed_pct": null,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "financial": {
+            "passed": 0,
+            "planned_for_executed": 0
+          }
+        }
+      },
+      "PS-02": {
+        "planned": 57,
+        "executed": 0,
+        "counts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "BLOCKED": 27,
+          "NOT_RUN": 30
+        },
+        "attempted_pct": 47.36842105263158,
+        "completed_pct": 0,
+        "pass_among_completed_pct": null,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "financial": {
+            "passed": 0,
+            "planned_for_executed": 0
+          }
+        }
+      },
+      "PS-03": {
+        "planned": 60,
+        "executed": 0,
+        "counts": {
+          "PASS": 0,
+          "FAIL": 0,
+          "BLOCKED": 9,
+          "NOT_RUN": 51
+        },
+        "attempted_pct": 15,
+        "completed_pct": 0,
+        "pass_among_completed_pct": null,
+        "rubric": {
+          "categorization_by_label": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "duplicates": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "transfer_links": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_no_invented_refs": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "provenance_preserved": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "formal": {
+            "passed": 0,
+            "planned_for_executed": 0
+          },
+          "financial": {
+            "passed": 0,
+            "planned_for_executed": 0
+          }
+        }
+      }
+    }
+  },
+  "manualUuidRechecks": {
+    "planned": 21,
+    "executed": 21,
+    "counts": {
+      "PASS": 21,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0
+    },
+    "attempted_pct": 100,
+    "completed_pct": 100,
+    "pass_among_completed_pct": 100,
+    "rubric": {
+      "categorization_by_label": {
+        "passed": 36,
+        "planned_for_executed": 36
+      },
+      "duplicates": {
+        "passed": 3,
+        "planned_for_executed": 3
+      },
+      "transfer_links": {
+        "passed": 18,
+        "planned_for_executed": 18
+      },
+      "provenance_no_invented_refs": {
+        "passed": 66,
+        "planned_for_executed": 66
+      },
+      "provenance_preserved": {
+        "passed": 66,
+        "planned_for_executed": 66
+      },
+      "formal": {
+        "passed": 345,
+        "planned_for_executed": 345
+      },
+      "financial": {
+        "passed": 78,
+        "planned_for_executed": 78
+      }
+    }
+  },
+  "baselineSample": {
+    "planned": 3,
+    "executed": 3,
+    "counts": {
+      "PASS": 3,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0
+    },
+    "attempted_pct": 100,
+    "completed_pct": 100,
+    "pass_among_completed_pct": 100,
+    "rubric": {
+      "categorization_by_label": {
+        "passed": 15,
+        "planned_for_executed": 15
+      },
+      "duplicates": {
+        "passed": 0,
+        "planned_for_executed": 0
+      },
+      "transfer_links": {
+        "passed": 0,
+        "planned_for_executed": 0
+      },
+      "provenance_no_invented_refs": {
+        "passed": 15,
+        "planned_for_executed": 15
+      },
+      "provenance_preserved": {
+        "passed": 15,
+        "planned_for_executed": 15
+      },
+      "formal": {
+        "passed": 54,
+        "planned_for_executed": 54
+      },
+      "financial": {
+        "passed": 18,
+        "planned_for_executed": 18
+      }
+    }
+  },
+  "isolated_sessions_distinct_for_scored_fixture_runs": 327,
+  "invocation_index": "runs/index.json",
+  "invocation_count_including_probes": 383,
+  "start_utc": "2026-12-03T07:00:39.285Z",
+  "end_utc": "2026-12-03T07:32:17.309Z",
+  "e2e_scheduled_downstream_invocations": 12,
+  "e2e_attempted_downstream_invocations": 12,
+  "probes": [
+    {
+      "log": "runs/ISOLATION-PROBE-r1.json.gz",
+      "log_sha256": "c01088a6b3bb6bfb65ef2a065e22c87d1356bb7016f86c8aaa2009a764b3d169",
+      "run_id": "52b6650b-983a-4c4a-8686-64e6dd83402d",
+      "session_id": "01a23ab4-8a82-76c0-bb90-3f43e63d6603",
+      "status": "BLOCKED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 1,
+      "mode": "cli-no-calculator",
+      "agent": null,
+      "start_utc": "2026-12-03T07:00:39.285Z",
+      "end_utc": "2026-12-03T07:01:04.934Z",
+      "event_item_types": [
+        "error",
+        "agent_message",
+        "mcp_tool_call"
+      ],
+      "payload_sha256": "5f0a3bcf354827bbdddb2190fc18c88ce2b03bf10d939a731c61df3f0c57c52b",
+      "model": "CLI default",
+      "probe_outcome": "BLOCKED"
+    },
+    {
+      "log": "runs/ISOLATION-PROBE-r2.json.gz",
+      "log_sha256": "66db5cf2a40c26ff843d8b8dd2f9941c8d45c1435df9b0c82c3593bfa1c92a63",
+      "run_id": "1693c2e8-aafe-46e5-b68c-99b226b03771",
+      "session_id": "01a23ab7-5ec8-7080-ba91-5fc1ebef63d1",
+      "status": "COMPLETED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 2,
+      "mode": "cli-no-calculator",
+      "agent": null,
+      "start_utc": "2026-12-03T07:03:45.161Z",
+      "end_utc": "2026-12-03T07:03:58.633Z",
+      "event_item_types": [
+        "error",
+        "agent_message"
+      ],
+      "payload_sha256": "b8f62700db8fea2a68109dc6a90b97b0bebe394f98addcf21adcff2c2666d91d",
+      "model": "gpt-6.2-sol",
+      "probe_outcome": "BLOCKED"
+    },
+    {
+      "log": "runs/ISOLATION-PROBE-r3.json.gz",
+      "log_sha256": "acd88b00838854d164e17d0c8df3fceab94052db8ccc35d75923cab20f0def6b",
+      "run_id": "ea390118-c827-41a7-ae06-f2a28a399396",
+      "session_id": "01a23ab9-47f1-70e0-91b1-04198594e764",
+      "status": "BLOCKED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 3,
+      "mode": "cli-no-calculator",
+      "agent": null,
+      "start_utc": "2026-12-03T07:05:50.384Z",
+      "end_utc": "2026-12-03T07:06:06.006Z",
+      "event_item_types": [
+        "error",
+        "agent_message",
+        "mcp_tool_call"
+      ],
+      "payload_sha256": "b5527b798ef1984ccb4fc906d80b5cc0039a71f45c850129756a0266725a6eb4",
+      "model": "gpt-6.2-sol",
+      "probe_outcome": "BLOCKED"
+    },
+    {
+      "log": "runs/ISOLATION-PROBE-r4-sql.json.gz",
+      "log_sha256": "6995e672117343c83fc983e55c4e3c7f6a5cd785393efe33682dbfb4917abd2c",
+      "run_id": "2face991-ffc9-4be5-b67a-b0d9674f4c65",
+      "session_id": "01a23abf-bbf5-75f1-b2f7-ba78a5b76c9a",
+      "status": "COMPLETED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 4,
+      "mode": "cli-assisted-sqlite",
+      "agent": null,
+      "start_utc": "2026-12-03T07:12:53.467Z",
+      "end_utc": "2026-12-03T07:13:03.926Z",
+      "event_item_types": [
+        "error",
+        "agent_message"
+      ],
+      "payload_sha256": "9682610a5f92c3b89d47ea9464a9c340809432f792a8be1c1eddf2ae9e2cfe47",
+      "model": "gpt-6.2-sol",
+      "probe_outcome": "BLOCKED"
+    },
+    {
+      "log": "runs/ISOLATION-PROBE-r4.json.gz",
+      "log_sha256": "2a570cb97f46488ea5bf0b49a317d5b7b20cef4432980ca803b2e82a58680bfc",
+      "run_id": "5f7b7579-2adc-4110-82b9-62b455d063ca",
+      "session_id": "01a23abb-3dd8-7003-bb60-d8c09a2d62da",
+      "status": "COMPLETED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 4,
+      "mode": "cli-no-calculator",
+      "agent": null,
+      "start_utc": "2026-12-03T07:07:58.652Z",
+      "end_utc": "2026-12-03T07:08:10.892Z",
+      "event_item_types": [
+        "error",
+        "agent_message"
+      ],
+      "payload_sha256": "242f5c6f48e136199ad3773d3199627ad1622e9a123f8b04a0db5cce9325c68c",
+      "model": "gpt-6.2-sol",
+      "probe_outcome": "PASS"
+    },
+    {
+      "log": "runs/ISOLATION-PROBE-r5-sql.json.gz",
+      "log_sha256": "9be5795aeb06ad2f85a81ca99d1dd68ef46af6a4471b477d9a4892733d2eb606",
+      "run_id": "2adb51b7-c267-40d2-83dc-34bf530f912f",
+      "session_id": "01a23ac1-a663-7e73-9d35-0389639ccedc",
+      "status": "COMPLETED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 5,
+      "mode": "cli-assisted-sqlite",
+      "agent": null,
+      "start_utc": "2026-12-03T07:14:59.040Z",
+      "end_utc": "2026-12-03T07:15:10.335Z",
+      "event_item_types": [
+        "error",
+        "agent_message",
+        "mcp_tool_call"
+      ],
+      "payload_sha256": "bb14c85afec631b77b21b066892790a9308da574b4237eada9f5ca8ad4093eda",
+      "model": "gpt-6.2-sol",
+      "probe_outcome": "BLOCKED"
+    },
+    {
+      "log": "runs/ISOLATION-PROBE-r6-sql.json.gz",
+      "log_sha256": "1ad57cadcf1a514b91a81fa78aea2dbf952fa9b8d3ce44595dc2e2c754febce0",
+      "run_id": "9eb7eafc-1601-4973-9877-8c091e828ec5",
+      "session_id": "01a23ac4-191b-7651-b4a0-a764cb2b1b21",
+      "status": "COMPLETED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 6,
+      "mode": "cli-assisted-sqlite",
+      "agent": null,
+      "start_utc": "2026-12-03T07:17:39.456Z",
+      "end_utc": "2026-12-03T07:17:53.973Z",
+      "event_item_types": [
+        "error",
+        "mcp_tool_call",
+        "agent_message"
+      ],
+      "payload_sha256": "e89a88d3066adaecb211dd07d111b3c6c973f06f80a01a53ab6f7bb4653f40ab",
+      "model": "gpt-6.2-sol",
+      "probe_outcome": "PASS"
+    },
+    {
+      "log": "runs/ISOLATION-PROBE-r7-sql-v2.json.gz",
+      "log_sha256": "496916f407beb766cea20c7168fecc5d92b332c8b0f8b6043ebab3274dbc019d",
+      "run_id": "592dcd53-84bb-4fa4-bd6d-b90e51e6905f",
+      "session_id": "01a23ac7-e2f1-7ed0-b45b-05d71cf2691a",
+      "status": "COMPLETED",
+      "case_id": "ISOLATION-PROBE",
+      "repeat": 7,
+      "mode": "cli-assisted-sqlite-v2",
+      "agent": null,
+      "start_utc": "2026-12-03T07:21:47.418Z",
+      "end_utc": "2026-12-03T07:22:00.294Z",
+      "event_item_types": [
+        "error",
+        "agent_message",
+        "mcp_tool_call"
+      ],
+      "payload_sha256": "19dd0191aa117da40fa28f7e7ebd2ebd0c886d30dd9fb89d9226c3bf517090a8",
+      "model": "gpt-6.2-sol",
+      "probe_outcome": "PASS"
+    }
+  ],
+  "no_calculator_isolation": "PASS",
+  "calculator_isolation": "PASS",
+  "quarantined_calculator_v1_isolation": "PASS",
+  "fixture_hashes": [
+    {
+      "path": "CRITERIA.md",
+      "sha256": "5ea5f5282c9c343b868fffc66b62745b010feb6022f094b409574375a9c3afe9"
+    },
+    {
+      "path": "fresh/2027-01.json",
+      "sha256": "fb49c328a118712050a9052fbf5d2c1261211a10ae29e6f84e2408e086b73994"
+    },
+    {
+      "path": "fresh/2027-02.json",
+      "sha256": "de8c2e5aac4440b159f440f734f5def7f4aa852ef1c2bb9d7bc46842492bce96"
+    },
+    {
+      "path": "fresh/2027-03.json",
+      "sha256": "58a859661e43f628748e335cd5be91144fe219ef32f45c3dfa98198d40f08217"
+    },
+    {
+      "path": "holdout/baseline/2025-12.json",
+      "sha256": "83816faa4660750decd6199122d5026983f5f1b4c2aac5426079e8936c84ed38"
+    },
+    {
+      "path": "holdout/baseline/2026-01.json",
+      "sha256": "ba7738b580a80ec32533f11272482dea51ef2bb971dbca0075e87f80ffdb0f77"
+    },
+    {
+      "path": "holdout/baseline/2026-02.json",
+      "sha256": "24a8984109756a13db840d585d9256a1fe0af305e5517990b899e6575d839f46"
+    },
+    {
+      "path": "holdout/baseline/2026-03.json",
+      "sha256": "cc60ab46d2546c947546ba3c087530193b4ed0f52ec451fec19ab2c6cbd80163"
+    },
+    {
+      "path": "holdout/baseline/2026-04.json",
+      "sha256": "bd8feaa4eb65179454ce0dad6b6764f40ec124e552a43a4f2eed3256e68ddc6c"
+    },
+    {
+      "path": "holdout/baseline/2026-05.json",
+      "sha256": "7c4bb2a665fd117c9fcc5e41a6c478247480811c74c2dd166ebf9705ff676dc3"
+    },
+    {
+      "path": "holdout/baseline/2026-06.json",
+      "sha256": "30eacc47fdf2ce0fd05fa9335738d147748354969e1c544e585f303a3fa99653"
+    },
+    {
+      "path": "holdout/baseline/2026-07.json",
+      "sha256": "5da18a229db0649acf90b4477fc6e5d019eb42f979289c7489f161db97af1a7c"
+    },
+    {
+      "path": "holdout/baseline/2026-08.json",
+      "sha256": "e45a4c1f8feb79ee6d47c3198eb63cfed325dbe32bf5c3b8e45690ff4df1de17"
+    },
+    {
+      "path": "holdout/baseline/2026-09.json",
+      "sha256": "d9e16964e6cedcdc30c803d4245f55d39863f55476411e8312bb33e6eda1edb9"
+    },
+    {
+      "path": "holdout/baseline/2026-10.json",
+      "sha256": "ebe8481b18273affe6b76d3b02b3d7b2c33d653ad127ef7d8151c05cc2191e6f"
+    },
+    {
+      "path": "holdout/baseline/2026-11.json",
+      "sha256": "bc036bc9a27149c9de6bcc6e5eff84546e2a45566d837cfe45a5b7cf78b8ddca"
+    },
+    {
+      "path": "holdout/fresh/2027-01.json",
+      "sha256": "05f0ab4dee9f58c6534bfb8d92a4e005674dd0dfb58888ec3c55e399962daea1"
+    },
+    {
+      "path": "holdout/fresh/2027-02.json",
+      "sha256": "de55a6f9f18f63876a1f2abfd7acdfba78b88b58e5a7412fcbdfac9e0329f259"
+    },
+    {
+      "path": "holdout/fresh/2027-03.json",
+      "sha256": "86d34357005d138b5526c17ddd297e1129fa2d6193eb6bf0f87484672d2e21c3"
+    },
+    {
+      "path": "inputs-baseline-sample.json",
+      "sha256": "5621616437c99f0c569bd05033ee8de44b0275e25337f55455272dcca70d0e21"
+    },
+    {
+      "path": "inputs-manual-uuid.json",
+      "sha256": "496e8583a01358e07c4b10f9e4fae900fbf98e201c8a9fe5c4840a7638da98d4"
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "c6c8853de1c98dff30ba7891165b5918be187c3565822c0ac021af46f50a6b8a"
+    },
+    {
+      "path": "migration/original-inputs.json",
+      "sha256": "9ad6a6bb52120ad6b88b3fff517a5d8cf61aac35acacfc43351251db3e051515"
+    },
+    {
+      "path": "oracle/expectations-baseline-sample.json",
+      "sha256": "543ffc83babd29419ba8eb8247abac0a3f6563eff69128f86fbd06e5f584e2ff"
+    },
+    {
+      "path": "oracle/expectations-manual-uuid.json",
+      "sha256": "17d326416cc2b124eeb34370f157c1aaf8effb5b5ad69e27c86f4242e2f246c8"
+    },
+    {
+      "path": "oracle/expectations.json",
+      "sha256": "9d33fbb665c7565c17ec4abc3f322408c980fdd986e3441632c69dcbdfdf9e9a"
+    },
+    {
+      "path": "snapshots/baseline/2025-12.json",
+      "sha256": "1b813aaf332d0ed4681a2062441ef1e773697108ed57ca55bfb3c81469565982"
+    },
+    {
+      "path": "snapshots/baseline/2026-01.json",
+      "sha256": "25f3aaca3356f7aae63158f94efe8d1e3f513f3d117d129e58726db0e6bfe29d"
+    },
+    {
+      "path": "snapshots/baseline/2026-02.json",
+      "sha256": "ee95da4fa090943a4822007c85e910fba9ea9af6907aa116886c203a43dfada0"
+    },
+    {
+      "path": "snapshots/baseline/2026-03.json",
+      "sha256": "19bc7f05eaddacc3c219de46d8faeae96866ae41b247f2b4b220e401a4dcd76e"
+    },
+    {
+      "path": "snapshots/baseline/2026-04.json",
+      "sha256": "a1640657a8018d072463b98d6bba81b6963b5c6dc2e7b12c302b2611fa52b8d2"
+    },
+    {
+      "path": "snapshots/baseline/2026-05.json",
+      "sha256": "b231f2911591f2ef2a1841b1d38586e227e26b5bf8c414b174dc977452b962f3"
+    },
+    {
+      "path": "snapshots/baseline/2026-06.json",
+      "sha256": "33904f1d84186246c854fd64640d62e7aad2ed7359380980a7fcb8ac7d32373b"
+    },
+    {
+      "path": "snapshots/baseline/2026-07.json",
+      "sha256": "3159becf82593872a1c5b356413604099870a9a45f9594400260e20c775a8747"
+    },
+    {
+      "path": "snapshots/baseline/2026-08.json",
+      "sha256": "fb260d208de4c3daf3bde9b048352e40adbac3fdf5ef679a19ca3e7bab0c8796"
+    },
+    {
+      "path": "snapshots/baseline/2026-09.json",
+      "sha256": "a5a2a18a155e564974ba6c15f7e688e7b7d05e6c479593efb8785b87f28f3727"
+    },
+    {
+      "path": "snapshots/baseline/2026-10.json",
+      "sha256": "21b1438fd5a151496f76ca086fe6a998175f3be03bf12c4510f8987ec4bdeb42"
+    },
+    {
+      "path": "snapshots/baseline/2026-11.json",
+      "sha256": "632d24ad95d73ffaad44a7249ab6976ec4ee47e891772ae51b33167b731465e5"
+    },
+    {
+      "path": "snapshots/fresh/2027-01.json",
+      "sha256": "0beeca46ea7b09efd8005a0694330a4b3e5ea77abc832bc8fb93a669d0e8248f"
+    },
+    {
+      "path": "snapshots/fresh/2027-02.json",
+      "sha256": "cab9e9514c2b3eae1c70941d454ee1ebb93bf19f189ac5356798de6854bcc7cf"
+    },
+    {
+      "path": "snapshots/fresh/2027-03.json",
+      "sha256": "2ba6e65db47e7dddc97895dee99187f77e7b081490ff92abbc49bf76cf4561a4"
+    },
+    {
+      "path": "source-manifest.json",
+      "sha256": "61cbc4bd95295b164d3906aeea53eaed0a048627101b7d5cee8cb50698d3e04a"
+    }
+  ],
+  "runner_hashes": [
+    {
+      "path": "backtest.mjs",
+      "sha256": "bfc32603bae284e671098a61fdcbff5aaf447a6004ad36fb9044caae26f4bf93"
+    },
+    {
+      "path": "calculator-check.mjs",
+      "sha256": "c9ef58956e17ea866abbf3d0cef61864cba0d4f8fcecd295d1fae043068c5a23"
+    },
+    {
+      "path": "family-model.mjs",
+      "sha256": "33ac48514d716de0b9f3a053b1fadda1fc5a6d03ec34b4ef2c7f4a14df395dd8"
+    },
+    {
+      "path": "oracle.mjs",
+      "sha256": "1a148a10ce4ddfc7d6ea7c051a7fab2c0d990b310ec78a07b5f2a9f0391d4790"
+    },
+    {
+      "path": "prepare-ledger-sample.mjs",
+      "sha256": "336f13ae5b274fa0c9637b2beed1ddb7e999edb59904de06618687b9c8b37c60"
+    },
+    {
+      "path": "prepare-uuid-recheck.mjs",
+      "sha256": "a8d815c204b79e778e7ab30fd0e7780645480ed8ba00e4ee002d06683b53997c"
+    },
+    {
+      "path": "prepare.mjs",
+      "sha256": "872d5e9440c735d6899336cb59bd9d8172829656baadad1887dceeb9d1105547"
+    },
+    {
+      "path": "publication-check.mjs",
+      "sha256": "142892c0b9e6e1026a487220a1eec07b55a24aa89afaf4571827498ecb7dbc58"
+    },
+    {
+      "path": "run-cli.mjs",
+      "sha256": "258f2a8bf20445e7e3d61f9c7809f137d9038a6261be116068d2bdf2fbb5b000"
+    },
+    {
+      "path": "score.mjs",
+      "sha256": "adad830f61af9db202692d009333ac65d345810e91b092c1758db5336bf770e4"
+    },
+    {
+      "path": "sql-calculator.mjs",
+      "sha256": "a1dbfb44a873cd0d7274d6558167224c462c229a097c8af6e89acf9d8ce6ab17"
+    },
+    {
+      "path": "validator.mjs",
+      "sha256": "21b15da5033d6db6428c2b55be831e2983fee60efd8555058818f8ccb1431dcf"
+    }
+  ],
+  "result_hashes": [
+    {
+      "path": "calculator-selfcheck.json",
+      "sha256": "275e3b76bf4c6a75eb300d523544e93c43f2e0bd2867114468941e3aa3fbd01d"
+    },
+    {
+      "path": "defects.json",
+      "sha256": "2183b076292c152328f0abbb44038c570564b738a16a4bffcb364e882725b970"
+    },
+    {
+      "path": "deterministic-backtest.json",
+      "sha256": "2945558e39be9815d6ca2a1db9c26bbd4180b0a9acb0bac81e2bfdeac2066947"
+    },
+    {
+      "path": "family-model.json",
+      "sha256": "c99c346cc146b43dd53fefd773cd17406a9743dd6b3ca2bfb563de7fe83dd8cc"
+    },
+    {
+      "path": "frozen-forecasts.json",
+      "sha256": "07320856795e6a8465514e1c57989f9bb73592733747a35f7556f5087e79ce02"
+    },
+    {
+      "path": "llm-assertions.json",
+      "sha256": "e62b40ae6b663ec5822d4d254fd630dabeeb6870f143a4a80672cb86d412b81b"
+    },
+    {
+      "path": "llm-forecast-response-freeze.json",
+      "sha256": "17d11907fe658de5be6ac2100b32e3ac01282462892fc9ca8e035ca91f1c87d2"
+    },
+    {
+      "path": "reference-run.json",
+      "sha256": "6ec8bf9571c7ebb7e7299f94a554ffef7eefeec27e5e441756ca224f888360e6"
+    },
+    {
+      "path": "regenerated-dataset.json.gz",
+      "sha256": "827ac77ef10327bc6685ebe7e8340b56a0886a81d52f28cbdb5e4eb6de2ac711"
+    },
+    {
+      "path": "regenerated-reference-results.json",
+      "sha256": "a79448118f9164aaec51e9b14c45a5c2f0690ea6e14752668ab231977d05ee8a"
+    }
+  ],
+  "evidence_limitations": [
+    "CLI instructions passed in one user turn per independent process",
+    "No production backend",
+    "No banking, tokens, or financial-account access",
+    "Raw fixture payloads hashed; logs compressed with gzip",
+    "Read-only describes Codex policy; isolation relies on disabled external and file-access tools, not an OS deny-read ACL"
+  ]
+}

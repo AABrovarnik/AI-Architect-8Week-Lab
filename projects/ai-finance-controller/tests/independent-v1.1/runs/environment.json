@@ -1,0 +1,51 @@
+{
+  "observed_utc": "2026-12-03T07:34:57.422Z",
+  "node": "v24.16.0",
+  "sqlite": "3.53.0",
+  "cli": {
+    "command": "codex --version",
+    "code": 0,
+    "stdout": "codex-cli 0.172.0\n",
+    "stderr": ""
+  },
+  "authorization": {
+    "command": "codex login status",
+    "code": 0,
+    "stdout": "",
+    "stderr": "Logged in using ChatGPT\n"
+  },
+  "catalog": {
+    "command": "codex debug models",
+    "code": 0,
+    "selected": {
+      "slug": "gpt-6.2-sol",
+      "display_name": "GPT-6.2-Sol",
+      "visibility": "list",
+      "context_window": 500000,
+      "default_reasoning_level": "low"
+    }
+  },
+  "features": {
+    "command": "codex features list",
+    "code": 0,
+    "selected_lines": [
+      "apps                                     stable             true",
+      "code_mode                                under development  false",
+      "code_mode_host                           stable             true",
+      "code_mode_only                           under development  false",
+      "computer_use                             stable             true",
+      "deferred_tool_world_state                stable             true",
+      "image_generation                         stable             true",
+      "in_app_browser                           stable             true",
+      "multi_agent                              deprecated         true",
+      "multi_agent_v2                           stable             false",
+      "plugins                                  stable             true",
+      "remote_plugin                            stable             true",
+      "shell_tool                               stable             true",
+      "skill_search                             stable             true",
+      "skip_host_skill_discovery                under development  false",
+      "tool_suggest                             stable             true",
+      "view_image                               stable             true"
+    ]
+  }
+}

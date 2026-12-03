@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "reference_backtest.js"
+  ],
+  "cwd": "<USERPROFILE>\\AppData\\Local\\Temp\\afc-reference-ITKFLG",
+  "node": "v24.16.0",
+  "start_utc": "2026-12-03T07:24:27.753Z",
+  "end_utc": "2026-12-03T07:24:28.008Z",
+  "code": 0,
+  "stdout": "{\"n\":60,\"wape_pct\":2.517422848623115,\"mae_minor\":141382.36666666667,\"bias_pct\":-2.0555196343795052,\"interval_coverage_pct\":90,\"overrun_actual\":8,\"overrun_detected\":2}\n",
+  "stderr": ""
+}

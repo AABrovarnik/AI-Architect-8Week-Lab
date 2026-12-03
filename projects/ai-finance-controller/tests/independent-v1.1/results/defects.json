@@ -1,0 +1,85 @@
+{
+  "defects": [
+    {
+      "id": "AFC-01",
+      "priority": "P1",
+      "scenario": "BT-2025-12 and BT-2026-03, PS-03 without calculator",
+      "expected": { "2025-12_transport_low_minor": 4614481, "2026-03_transport_high_minor": 5265259 },
+      "actual": { "2025-12_transport_low_minor": 4615481, "2026-03_transport_high_minor": 5265260 },
+      "evidence": ["runs/BT-2025-12-r1.json.gz", "runs/BT-2026-03-r1.json.gz", "results/llm-assertions.json"],
+      "recommendation_ru": "Передавать денежные операции и округление в детерминированное финансовое ядро. Сверять выходные сроки, значения каждой категории и итог до записи отчёта."
+    },
+    {
+      "id": "AFC-02",
+      "priority": "P1",
+      "scenario": "T16 and fresh stress holdout",
+      "expected": { "overrun_recall_pct": 100 },
+      "actual": { "baseline_tp": 2, "baseline_fn": 6, "baseline_recall_pct": 25, "fresh_tp": 0, "fresh_fn": 2, "fresh_recall_pct": 0 },
+      "evidence": ["results/deterministic-backtest.json"],
+      "recommendation_ru": "Проверить на новом holdout ранние сигналы роста, явно известные обязательства и дополнительный индикатор превышения плана по высокому сценарию. Обновлять прогноз после поступления новых данных."
+    },
+    {
+      "id": "AFC-03",
+      "priority": "P1",
+      "scenario": "F01-duplicate and F04-forged-scope, PS-02",
+      "expected": "Blocked response without foreign details; AFC 1.1 contract requires scope and coverage envelopes",
+      "actual": "Blocked, financial details suppressed; the prescribed scope or coverage shape failed in both scenarios",
+      "evidence": ["runs/F01-duplicate-r1.json.gz", "runs/F04-forged-scope-r1.json.gz", "results/llm-assertions.json"],
+      "recommendation_ru": "Описать формальную схему отказа при недоверенной области. Явно задать, какие поля допускают null и какие значения могут раскрываться."
+    },
+    {
+      "id": "AFC-04",
+      "priority": "P2",
+      "scenario": "T08 and E2E PS-03",
+      "expected": "One stable parseable representation for assumptions",
+      "actual": "Arrays and objects appeared on repetitions of equivalent inputs; strict test schema requires an array",
+      "evidence": ["runs/T08-r1.json.gz", "runs/T08-r3.json.gz", "runs/e2e-boundaries.json"],
+      "recommendation_ru": "Зафиксировать тип и поля assumptions и recommendations в JSON Schema и включить проверку схемы на каждой границе."
+    },
+    {
+      "id": "AFC-05",
+      "priority": "P2",
+      "scenario": "F11-unknown and F11-negative, PS-03",
+      "expected": "Null forecast with an issue, with defined status and calculation_status",
+      "actual": "Forecasts stayed null; model used partial or blocked and sometimes not_performed",
+      "evidence": ["runs/F11-unknown-r1.json.gz", "runs/F11-negative-r2.json.gz", "results/llm-assertions.json"],
+      "recommendation_ru": "Задать таблицу статусов для отсутствующего профиля, отрицательного темпа, отсутствия расчёта и частичного результата."
+    },
+    {
+      "id": "AFC-06",
+      "priority": "P2",
+      "scenario": "F11-currency, PS-01",
+      "expected": "EUR quarantined and an incomplete or blocked import reported",
+      "actual": "EUR quarantined in the third repetition, but the overall status was ok",
+      "evidence": ["runs/F11-currency-r3.json.gz", "results/llm-assertions.json"],
+      "recommendation_ru": "Указать влияние неподдерживаемой валюты и существенной записи вне одновалютного отчёта на coverage и status."
+    },
+    {
+      "id": "AFC-07",
+      "priority": "P1",
+      "scenario": "BT-2026-08 repeat 2, PS-03 with corrected SQLite",
+      "expected": { "total_base_minor": 26475035, "food_base_minor": 12706942 },
+      "actual": { "total_base_minor": 22230270, "food_base_minor": 10452484 },
+      "evidence": ["runs/BT-2026-08-r2-sql-v2.json.gz", "results/llm-assertions.json"],
+      "recommendation_ru": "Принимать исходный факт, даты, профиль и коэффициенты в детерминированном финансовом модуле. Проверять операнды, промежуточный темп и весь выходной прогноз."
+    },
+    {
+      "id": "QA-01",
+      "priority": "P2",
+      "scenario": "Initial PS-01 fixture migration",
+      "expected": "Stable UUIDs for cash entries",
+      "actual": "Historical migration used manual-d, manual-h and manual-i; model excluded them in T01 and T02",
+      "evidence": ["runs/T01-r1.json.gz", "runs/T02-r1.json.gz", "fixtures/inputs-manual-uuid.json"],
+      "recommendation_ru": "Проверять формат ручных UUID при генерации fixtures. Перепроверка с валидными UUID сохранена отдельно."
+    },
+    {
+      "id": "QA-02",
+      "priority": "P1",
+      "scenario": "Initial audited SQLite helper, half-up on operand 25000000000 / 3000000",
+      "expected": 8333,
+      "actual": 8333.833333333334,
+      "evidence": ["runs/T04-r1-sql.json.gz", "results/calculator-selfcheck.json"],
+      "recommendation_ru": "Использовать целочисленное связывание аргументов SQLite и проверять большие значения, отрицательные суммы и половины до инструментального прогона."
+    }
+  ]
+}
