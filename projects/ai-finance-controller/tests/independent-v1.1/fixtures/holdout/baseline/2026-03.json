@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "period_end": "2026-03-31",
+  "actual": {
+    "food": 12678122,
+    "transport": 4950519,
+    "utilities": 4550000,
+    "leisure": 3723116,
+    "other": 2651976
+  }
+}

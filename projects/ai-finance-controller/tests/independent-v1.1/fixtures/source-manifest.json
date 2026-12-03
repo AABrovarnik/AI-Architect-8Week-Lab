@@ -1,0 +1,201 @@
+{
+  "baseline": "b8ac78fec63cc5ce7d730c63a8be1fb902385541",
+  "sources": [
+    {
+      "path": "CODEX_INDEPENDENT_TEST_TZ.md",
+      "blob_sha": "f624b50742a5efefe835878a8940816a4bae5e51",
+      "worktree_sha256": "87101f4269bc835dd35a3f3690b4a5f066db204409b6dd7bb295fc34f5386157",
+      "version": "Версия ТЗ 1.0 | 2026-12-03 | расширенный шаг 3. Шаг 4 запрещен без отдельного подтверждения."
+    },
+    {
+      "path": "DATA_CONTRACT.md",
+      "blob_sha": "3563c92045ef3b505e0965c65f251de492ed5574",
+      "worktree_sha256": "d15a8cf3238b51dee8c535bf5728e825b14a2b01c17ea775e5ea7c4c67c6a3df",
+      "version": "Статус: расширение 1.1; базовые правила ниже, семейное расширение имеет приоритет. Все примеры синтетические."
+    },
+    {
+      "path": "PROJECT_BRIEF.md",
+      "blob_sha": "60ecfd40473bb0c3b03c8aee5f1e61c91f3c9906",
+      "worktree_sha256": "34963aef9a77822bbde8784ab64b58c6a2d725bc92209e4b839b15cbce85b413",
+      "version": "Версия 1.1 | 2026-12-03 | Шаг 1 утвержден; расширение шагов 2–3; шаг 4 не начат."
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "blob_sha": "b9a9774c6cec3a1eb14282983094f68886155a17",
+      "worktree_sha256": "acda2fe2ae53258898c6a8c17859b88d9fceadeeda58b421b39095a9dac63db0",
+      "version": "Дата: 2026-12-03. Версия тестируемых документов: AFC 1.0."
+    },
+    {
+      "path": "TEST_REPORT_V1.1.md",
+      "blob_sha": "01f5060d9f7b48c5965e510bba6a04b24fa55bde",
+      "worktree_sha256": "f8e02888b82c67e48b5108a967b4273bff05f3a3c764bd9056bdd5b8f916fb70",
+      "version": "2026-12-03. Только синтетические данные. Версия промптов 1.1."
+    },
+    {
+      "path": "prompts/PS-01_FINANCIAL_DATA_PROCESSOR.md",
+      "blob_sha": "f4c8071f843854a0b54ffacb4e761d4294b86422",
+      "worktree_sha256": "3062abd3f511cbf270502a6588e3bc15c01a650e2276464e7aab0b008cb3cbd4",
+      "version": "Версия 1.1 | Шаг 2 | Семейное расширение; примеры 1.0 ниже исторические, применять дополнение 1.1"
+    },
+    {
+      "path": "prompts/PS-02_BUDGET_CONTROLLER.md",
+      "blob_sha": "1f2bfc56513b3b2bf17b628ed6a0439b7f976579",
+      "worktree_sha256": "57b5ae28b5c2674c2ebf079c93d9ca5ec5c6d22b90911b47f5346beefec847bc",
+      "version": "Версия 1.1 | Шаг 2 | Семейное расширение; примеры 1.0 ниже исторические, применять дополнение 1.1"
+    },
+    {
+      "path": "prompts/PS-03_FINANCIAL_FORECASTER.md",
+      "blob_sha": "6d2226729db2675963a40880d1bf8f1f400cf545",
+      "worktree_sha256": "2c40ec376f6d5a0fb28f457b610c77c535b500b43abf1e8caaa0d85e924f6c9c",
+      "version": "Версия 1.1 | Шаг 2 | Семейное расширение; примеры 1.0 ниже исторические, применять дополнение 1.1"
+    },
+    {
+      "path": "tests/STEP03_CHECK_RESULTS.json",
+      "blob_sha": "23f85c29a2033a8455ce8a07829c791dcf75b422",
+      "worktree_sha256": "a21a6da7ccb7842411c2b323e9ffdb7501575085f63e321f0a9fe1be450c8771",
+      "version": null
+    },
+    {
+      "path": "tests/STEP03_MANUAL_CASES.json",
+      "blob_sha": "4223d686293b8c3bb5f22fb7fcd7253e42e51c39",
+      "worktree_sha256": "51e1413bc78ccebed4be9071a4610e323564d9c152c75a9de0d39b45267ec6e6",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/backtest_results.json",
+      "blob_sha": "3888ae673ae53b14e38f0f88d3aec9d24ffaf9b4",
+      "worktree_sha256": "8c8e090fd4564d7b3052c6e96307c522d43aee3a9d5de101f5a52d5a14d2fb22",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2025-12.json",
+      "blob_sha": "cf665369a9babc847416cdfd247aa1106b92527e",
+      "worktree_sha256": "0da7fa2f8f5cd2c88bfc7292db9d76918b92c21f147d03f18e3a9a150afbc67c",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-01.json",
+      "blob_sha": "bdcb50d485d24c2915abb0e020f3c93d7deeae75",
+      "worktree_sha256": "edca42cc80916c71c4ef0a37b1af9b2621de26e07c0946b6f5181f6995f0bfa7",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-02.json",
+      "blob_sha": "fb89c23f69fabf3885c016f25ba694cbfd9be598",
+      "worktree_sha256": "0120cf51c3318c9ce1a83c8fde06a1697798322acf9597b838f46207f51548b5",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-03.json",
+      "blob_sha": "29caacddabe6fe21abdee6e1f960b524702f0215",
+      "worktree_sha256": "c712c7692036a83005ffeb73a970e855a8c32363e7385c5e3b1f56d843dfa1e7",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-04.json",
+      "blob_sha": "20fd9ce36d6354e91f5a05e78b4f531511585c7f",
+      "worktree_sha256": "1477bc30d7127a47a77ee38de45561a52fa27a44af1da3b01483b69c516af3d8",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-05.json",
+      "blob_sha": "bed4748c3b5dcc00b39f14769b31f1559cf01c99",
+      "worktree_sha256": "dd8b66c4eef7885e6a3cdc3b6db76a982b2bb758f18a5d4ee3c809bfb530cae7",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-06.json",
+      "blob_sha": "8c87b9697f2525620edd08784ba9b7d8ad5a7380",
+      "worktree_sha256": "9a8ffc9acb4e21f36607ecfafec3a1cd33370d1bff47e543d9b1fd353f24913f",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-07.json",
+      "blob_sha": "22c6de0bd7f62a681d4a68d171a44686077d0d73",
+      "worktree_sha256": "a8ae3bffbab8ac690f1a06775f1aeb2ab084cedc392bca339278902d7efdf623",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-08.json",
+      "blob_sha": "586fb718c4424ff1c050f3fb4cde73f597af2077",
+      "worktree_sha256": "851aad4fd69658123c1d4e0e4c4bc087d166e26c81cea8ebe797e83a86b69bb4",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-09.json",
+      "blob_sha": "cff9c1311da091cf639619d088f5fa639f4d865f",
+      "worktree_sha256": "69d422d7397baa184c7d5c53ec852979d26dfb24b0750995b455f619c1ed4496",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-10.json",
+      "blob_sha": "ad0a2c41e3f439f055c2e318b1e438771bc8053f",
+      "worktree_sha256": "df562dbdf99077346de97ee4fed902e8b549814247708ff760df2f2c4bf58880",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/data/2026-11.json",
+      "blob_sha": "9c4038277cec85ca249e3613377cd3231cb2185e",
+      "worktree_sha256": "0f0bd62662ed1ae899c87967b17df2b8c16e9dc7f417b62d80b8c42d25078f12",
+      "version": null
+    },
+    {
+      "path": "tests/v1.1/reference_backtest.js",
+      "blob_sha": "df5882d2a074cefbd6075e06ec8cf8cd4e301cba",
+      "worktree_sha256": "cd8719956874c24f77652c6b62420aa89206e0ec9636dd80faddcd0eb6737797",
+      "version": null
+    }
+  ],
+  "tzBlobChecks": [
+    {
+      "path": "PROJECT_BRIEF.md",
+      "expected": "60ecfd40473bb0c3b03c8aee5f1e61c91f3c9906",
+      "actual": "60ecfd40473bb0c3b03c8aee5f1e61c91f3c9906"
+    },
+    {
+      "path": "DATA_CONTRACT.md",
+      "expected": "3563c92045ef3b505e0965c65f251de492ed5574",
+      "actual": "3563c92045ef3b505e0965c65f251de492ed5574"
+    },
+    {
+      "path": "prompts/PS-01_FINANCIAL_DATA_PROCESSOR.md",
+      "expected": "f4c8071f843854a0b54ffacb4e761d4294b86422",
+      "actual": "f4c8071f843854a0b54ffacb4e761d4294b86422"
+    },
+    {
+      "path": "prompts/PS-02_BUDGET_CONTROLLER.md",
+      "expected": "1f2bfc56513b3b2bf17b628ed6a0439b7f976579",
+      "actual": "1f2bfc56513b3b2bf17b628ed6a0439b7f976579"
+    },
+    {
+      "path": "prompts/PS-03_FINANCIAL_FORECASTER.md",
+      "expected": "6d2226729db2675963a40880d1bf8f1f400cf545",
+      "actual": "6d2226729db2675963a40880d1bf8f1f400cf545"
+    },
+    {
+      "path": "TEST_REPORT_V1.1.md",
+      "expected": "01f5060d9f7b48c5965e510bba6a04b24fa55bde",
+      "actual": "01f5060d9f7b48c5965e510bba6a04b24fa55bde"
+    },
+    {
+      "path": "tests/v1.1/reference_backtest.js",
+      "expected": "df5882d2a074cefbd6075e06ec8cf8cd4e301cba",
+      "actual": "df5882d2a074cefbd6075e06ec8cf8cd4e301cba"
+    },
+    {
+      "path": "tests/v1.1/backtest_results.json",
+      "expected": "3888ae673ae53b14e38f0f88d3aec9d24ffaf9b4",
+      "actual": "3888ae673ae53b14e38f0f88d3aec9d24ffaf9b4"
+    },
+    {
+      "path": "tests/STEP03_MANUAL_CASES.json",
+      "expected": "4223d686293b8c3bb5f22fb7fcd7253e42e51c39",
+      "actual": "4223d686293b8c3bb5f22fb7fcd7253e42e51c39"
+    },
+    {
+      "path": "tests/STEP03_CHECK_RESULTS.json",
+      "expected": "23f85c29a2033a8455ce8a07829c791dcf75b422",
+      "actual": "23f85c29a2033a8455ce8a07829c791dcf75b422"
+    }
+  ]
+}
