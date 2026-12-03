@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "cases": {
+    "SAMPLE-BASELINE-PS01": {
+      "status": "ok",
+      "net": 981472,
+      "confirmed": {
+        "S3": [
+          "expense",
+          70405,
+          "food"
+        ],
+        "S16": [
+          "expense",
+          30747,
+          "transport"
+        ],
+        "S1": [
+          "expense",
+          850000,
+          "utilities"
+        ],
+        "S17": [
+          "expense",
+          15906,
+          "leisure"
+        ],
+        "S6": [
+          "expense",
+          14414,
+          "other"
+        ]
+      }
+    }
+  }
+}

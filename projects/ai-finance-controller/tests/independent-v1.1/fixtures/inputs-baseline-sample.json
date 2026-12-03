@@ -1,0 +1,210 @@
+{
+  "synthetic": true,
+  "derived_from": "tests/v1.1/data/2025-12.json",
+  "cases": [
+    {
+      "id": "SAMPLE-BASELINE-PS01",
+      "agent": "PS-01",
+      "repeat": 3,
+      "description": "Выборка реально сохранённых строк из пяти категорий; описания добавлены адаптером из скрытых категорий",
+      "input": {
+        "period": {
+          "start": "2025-12-01",
+          "end": "2025-12-31",
+          "as_of": "2025-12-31"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "M1-bank",
+          "M1-cash"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "M1-bank",
+            "M1-cash"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "M1-bank",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-31",
+                  "updated_at": "2025-12-31T21:00:00Z"
+                },
+                {
+                  "account_id": "M1-cash",
+                  "covered_from": "2025-12-01",
+                  "covered_through": "2025-12-31",
+                  "updated_at": "2025-12-31T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "transport": "Транспорт",
+          "utilities": "ЖКХ",
+          "leisure": "Досуг",
+          "other": "Прочее"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "проезд": "transport",
+          "ЖКХ": "utilities",
+          "кино": "leisure",
+          "прочее": "other"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "S3",
+            "bank_id": "S3",
+            "account": "M1-bank",
+            "account_id": "M1-bank",
+            "date": "2025-12-01",
+            "known_at": "2025-12-01",
+            "type": "expense",
+            "status": "posted",
+            "currency": "RUB",
+            "amount_minor": 70405,
+            "description": "магазин",
+            "external_id": "S3",
+            "source_system": "synthetic-bank",
+            "member_id": "M1",
+            "family_id": "F1",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "S1",
+            "bank_id": "S1",
+            "account": "M1-bank",
+            "account_id": "M1-bank",
+            "date": "2025-12-25",
+            "known_at": "2025-12-25",
+            "type": "expense",
+            "status": "posted",
+            "currency": "RUB",
+            "amount_minor": 850000,
+            "description": "ЖКХ",
+            "external_id": "S1",
+            "source_system": "synthetic-bank",
+            "member_id": "M1",
+            "family_id": "F1",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "S6",
+            "bank_id": "S6",
+            "account": "M1-bank",
+            "account_id": "M1-bank",
+            "date": "2025-12-01",
+            "known_at": "2025-12-01",
+            "type": "expense",
+            "status": "posted",
+            "currency": "RUB",
+            "amount_minor": 14414,
+            "description": "прочее",
+            "external_id": "S6",
+            "source_system": "synthetic-bank",
+            "member_id": "M1",
+            "family_id": "F1",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "S16",
+            "bank_id": null,
+            "account": "M1-cash",
+            "account_id": "M1-cash",
+            "date": "2025-12-04",
+            "known_at": "2025-12-04",
+            "type": "expense",
+            "status": "posted",
+            "currency": "RUB",
+            "amount_minor": 30747,
+            "description": "проезд",
+            "external_id": "40000000-0000-4000-8000-000000000016",
+            "source_system": "synthetic-cash",
+            "member_id": "M1",
+            "family_id": "F1",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "S17",
+            "bank_id": null,
+            "account": "M1-cash",
+            "account_id": "M1-cash",
+            "date": "2025-12-04",
+            "known_at": "2025-12-04",
+            "type": "expense",
+            "status": "posted",
+            "currency": "RUB",
+            "amount_minor": 15906,
+            "description": "кино",
+            "external_id": "40000000-0000-4000-8000-000000000017",
+            "source_system": "synthetic-cash",
+            "member_id": "M1",
+            "family_id": "F1",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "M1-bank",
+            "M1-cash"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "M1-bank",
+                "covered_from": "2025-12-01",
+                "covered_through": "2025-12-31",
+                "updated_at": "2025-12-31T21:00:00Z"
+              },
+              {
+                "account_id": "M1-cash",
+                "covered_from": "2025-12-01",
+                "covered_through": "2025-12-31",
+                "updated_at": "2025-12-31T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      }
+    }
+  ]
+}
