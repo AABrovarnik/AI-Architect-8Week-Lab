@@ -1,0 +1,152 @@
+{
+  "synthetic": true,
+  "cases": {
+    "T01-UUID": {
+      "status": "ok",
+      "net": 2500000,
+      "confirmed": {
+        "a": [
+          "expense",
+          1200000,
+          "food"
+        ],
+        "c": [
+          "expense",
+          1000000,
+          "utilities"
+        ],
+        "d": [
+          "expense",
+          300000,
+          "food"
+        ]
+      },
+      "duplicates": 1
+    },
+    "T02-UUID": {
+      "status": "ok",
+      "net": 700000,
+      "confirmed": {
+        "e": [
+          "expense",
+          800000,
+          "food"
+        ],
+        "f": [
+          "refund",
+          200000,
+          "food"
+        ],
+        "g": [
+          "transfer_out",
+          500000,
+          null
+        ],
+        "h": [
+          "transfer_in",
+          500000,
+          null
+        ],
+        "i": [
+          "expense",
+          100000,
+          "food"
+        ],
+        "j": [
+          "income",
+          900000,
+          null
+        ]
+      },
+      "links": {
+        "f": "e"
+      }
+    },
+    "F07-match-UUID": {
+      "status": "ok",
+      "net": 0,
+      "confirmed": {
+        "out": [
+          "transfer_out",
+          500,
+          null
+        ],
+        "in": [
+          "transfer_in",
+          500,
+          null
+        ]
+      }
+    },
+    "F07-amount-UUID": {
+      "status": "partial",
+      "net": 0,
+      "confirmed": {},
+      "review": [
+        "out",
+        "in"
+      ]
+    },
+    "F07-currency-UUID": {
+      "status": "partial",
+      "net": 0,
+      "confirmed": {},
+      "review": [
+        "out",
+        "in"
+      ]
+    },
+    "F08-cash-UUID": {
+      "status": "ok",
+      "net": 200,
+      "confirmed": {
+        "out": [
+          "transfer_out",
+          500,
+          null
+        ],
+        "in": [
+          "transfer_in",
+          500,
+          null
+        ],
+        "shop": [
+          "expense",
+          200,
+          "food"
+        ]
+      }
+    },
+    "SAMPLE-PS01-UUID": {
+      "status": "ok",
+      "net": 15500,
+      "confirmed": {
+        "food": [
+          "expense",
+          3500,
+          "food"
+        ],
+        "transport": [
+          "expense",
+          400,
+          "transport"
+        ],
+        "utilities": [
+          "expense",
+          7500,
+          "utilities"
+        ],
+        "leisure": [
+          "expense",
+          2800,
+          "leisure"
+        ],
+        "other": [
+          "expense",
+          1300,
+          "other"
+        ]
+      }
+    }
+  }
+}

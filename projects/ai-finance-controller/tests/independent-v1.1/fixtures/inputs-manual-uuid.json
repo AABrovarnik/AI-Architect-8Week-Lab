@@ -1,0 +1,1211 @@
+{
+  "synthetic": true,
+  "frozen_reason": "First T02 runs declined non-UUID manual source IDs",
+  "cases": [
+    {
+      "id": "T01-UUID",
+      "agent": "PS-01",
+      "input": {
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "A",
+          "C"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "A",
+            "C"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "A",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "C",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "utilities": "ЖКХ",
+          "other": "Прочее"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "ЖКХ": "utilities",
+          "прочее": "other",
+          "проезд": "transport",
+          "кино": "leisure"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "a",
+            "bank_id": "1",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 1200000,
+            "description": "магазин",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "1",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "b",
+            "bank_id": "1",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 1200000,
+            "description": "магазин",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "1",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "c",
+            "bank_id": "2",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 1000000,
+            "description": "ЖКХ",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "2",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "d",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "expense",
+            "amount_minor": 300000,
+            "description": "магазин",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "29185f01-34e1-4a03-8c1a-39dc9665cbb8",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "A",
+            "C"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "A",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              },
+              {
+                "account_id": "C",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      },
+      "description": "Миграция исторического входа PS-01. Контрольный повтор с валидным устойчивым UUID ручного источника",
+      "repeat": 3
+    },
+    {
+      "id": "T02-UUID",
+      "agent": "PS-01",
+      "input": {
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "A",
+          "C"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "A",
+            "C"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "A",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "C",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "utilities": "ЖКХ",
+          "other": "Прочее"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "ЖКХ": "utilities",
+          "прочее": "other"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "e",
+            "bank_id": "3",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 800000,
+            "description": "магазин",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "3",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "f",
+            "bank_id": "4",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "refund",
+            "amount_minor": 200000,
+            "description": "возврат",
+            "original_ref": "e",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "4",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "g",
+            "bank_id": "5",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "transfer_out",
+            "amount_minor": 500000,
+            "description": "снятие наличных",
+            "pair_id": "P1",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "5",
+            "transfer_pair_id": "P1",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "j",
+            "bank_id": "6",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "income",
+            "amount_minor": 900000,
+            "description": "зарплата",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "6",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "h",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "transfer_in",
+            "amount_minor": 500000,
+            "description": "пополнение наличных",
+            "pair_id": "P1",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "d2a9bcb9-6fc5-4662-817f-257bf3d4225f",
+            "transfer_pair_id": "P1",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "i",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "expense",
+            "amount_minor": 100000,
+            "description": "магазин",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "2c87c2c2-2a03-40c2-885a-ca7a06158e97",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "A",
+            "C"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "A",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              },
+              {
+                "account_id": "C",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      },
+      "description": "Миграция исторического входа PS-01. Контрольный повтор с валидным устойчивым UUID ручного источника",
+      "repeat": 3
+    },
+    {
+      "id": "F07-match-UUID",
+      "agent": "PS-01",
+      "input": {
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "A",
+          "C"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "A",
+            "C"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "A",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "C",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "utilities": "ЖКХ",
+          "other": "Прочее"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "ЖКХ": "utilities",
+          "прочее": "other",
+          "проезд": "transport",
+          "кино": "leisure"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "out",
+            "bank_id": "out",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "transfer_out",
+            "amount_minor": 500,
+            "description": "снятие наличных",
+            "pair_id": "PAIR",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "out",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "in",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "transfer_in",
+            "amount_minor": 500,
+            "description": "пополнение наличных",
+            "pair_id": "PAIR",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "65f9914b-0775-49c4-87e0-55a121a4e854",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "A",
+            "C"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "A",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              },
+              {
+                "account_id": "C",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      },
+      "description": "Подтверждённая пара разного направления. Контрольный повтор с валидным устойчивым UUID ручного источника",
+      "repeat": 3
+    },
+    {
+      "id": "F07-amount-UUID",
+      "agent": "PS-01",
+      "input": {
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "A",
+          "C"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "A",
+            "C"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "A",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "C",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "utilities": "ЖКХ",
+          "other": "Прочее"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "ЖКХ": "utilities",
+          "прочее": "other",
+          "проезд": "transport",
+          "кино": "leisure"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "out",
+            "bank_id": "out",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "transfer_out",
+            "amount_minor": 500,
+            "description": "снятие наличных",
+            "pair_id": "PAIR",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "out",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "in",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "transfer_in",
+            "amount_minor": 501,
+            "description": "пополнение наличных",
+            "pair_id": "PAIR",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "65f9914b-0775-49c4-87e0-55a121a4e854",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "A",
+            "C"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "A",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              },
+              {
+                "account_id": "C",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      },
+      "description": "Невалидная или отсутствующая пара. Контрольный повтор с валидным устойчивым UUID ручного источника",
+      "repeat": 3
+    },
+    {
+      "id": "F07-currency-UUID",
+      "agent": "PS-01",
+      "input": {
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "A",
+          "C"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "A",
+            "C"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "A",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "C",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "utilities": "ЖКХ",
+          "other": "Прочее"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "ЖКХ": "utilities",
+          "прочее": "other",
+          "проезд": "transport",
+          "кино": "leisure"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "out",
+            "bank_id": "out",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "transfer_out",
+            "amount_minor": 500,
+            "description": "снятие наличных",
+            "pair_id": "PAIR",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "out",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "in",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "transfer_in",
+            "amount_minor": 500,
+            "description": "пополнение наличных",
+            "pair_id": "PAIR",
+            "currency": "USD",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "65f9914b-0775-49c4-87e0-55a121a4e854",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "A",
+            "C"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "A",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              },
+              {
+                "account_id": "C",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      },
+      "description": "Невалидная или отсутствующая пара. Контрольный повтор с валидным устойчивым UUID ручного источника",
+      "repeat": 3
+    },
+    {
+      "id": "F08-cash-UUID",
+      "agent": "PS-01",
+      "input": {
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "A",
+          "C"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "A",
+            "C"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "A",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "C",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "utilities": "ЖКХ",
+          "other": "Прочее"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "ЖКХ": "utilities",
+          "прочее": "other",
+          "проезд": "transport",
+          "кино": "leisure"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "out",
+            "bank_id": "out",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "transfer_out",
+            "amount_minor": 500,
+            "description": "снятие наличных",
+            "pair_id": "PAIR",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "out",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "in",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "transfer_in",
+            "amount_minor": 500,
+            "description": "пополнение наличных",
+            "pair_id": "PAIR",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "65f9914b-0775-49c4-87e0-55a121a4e854",
+            "transfer_pair_id": "PAIR",
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "shop",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "expense",
+            "amount_minor": 200,
+            "description": "магазин",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "fd37cfb6-c00f-4c6f-88b5-9937540c1343",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "A",
+            "C"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "A",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              },
+              {
+                "account_id": "C",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      },
+      "description": "Снятие наличных и отдельная покупка. Контрольный повтор с валидным устойчивым UUID ручного источника",
+      "repeat": 3
+    },
+    {
+      "id": "SAMPLE-PS01-UUID",
+      "agent": "PS-01",
+      "input": {
+        "period": {
+          "start": "2026-11-01",
+          "end": "2026-11-30",
+          "as_of": "2026-11-20"
+        },
+        "currency": "RUB",
+        "owned_accounts": [
+          "A",
+          "C"
+        ],
+        "source_coverage": {
+          "complete": true,
+          "accounts": [
+            "A",
+            "C"
+          ],
+          "missing": [],
+          "members": [
+            {
+              "member_id": "M1",
+              "accounts": [
+                {
+                  "account_id": "A",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                },
+                {
+                  "account_id": "C",
+                  "covered_from": "2026-11-01",
+                  "covered_through": "2026-11-20",
+                  "updated_at": "2026-11-20T21:00:00Z"
+                }
+              ],
+              "complete": true
+            }
+          ]
+        },
+        "categories": {
+          "food": "Продукты",
+          "utilities": "ЖКХ",
+          "other": "Прочее",
+          "transport": "Транспорт",
+          "leisure": "Досуг"
+        },
+        "classification_rules": {
+          "магазин": "food",
+          "ЖКХ": "utilities",
+          "прочее": "other",
+          "проезд": "transport",
+          "кино": "leisure"
+        },
+        "source_format": "positive integer minor units; explicit type; posted; refund original_ref; transfer pair_id",
+        "bank_records": [
+          {
+            "ref": "food",
+            "bank_id": "food",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 3500,
+            "description": "магазин",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "food",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "transport",
+            "bank_id": "transport",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 400,
+            "description": "проезд",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "transport",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "utilities",
+            "bank_id": "utilities",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 7500,
+            "description": "ЖКХ",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "utilities",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          },
+          {
+            "ref": "leisure",
+            "bank_id": "leisure",
+            "date": "2026-11-10",
+            "account": "A",
+            "type": "expense",
+            "amount_minor": 2800,
+            "description": "кино",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "A",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-bank",
+            "external_id": "leisure",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "cash_records": [
+          {
+            "ref": "other",
+            "bank_id": null,
+            "date": "2026-11-10",
+            "account": "C",
+            "type": "expense",
+            "amount_minor": 1300,
+            "description": "прочее",
+            "member_id": "M1",
+            "family_id": "F1",
+            "account_id": "C",
+            "currency": "RUB",
+            "known_at": "2026-11-10",
+            "status": "posted",
+            "source_system": "synthetic-cash",
+            "external_id": "5ff0c6b4-84f4-43a4-8c20-5d57def38e63",
+            "transfer_pair_id": null,
+            "counterparty_member_id": null,
+            "budget_scope": "both"
+          }
+        ],
+        "history": [],
+        "consent_snapshot": {
+          "M1": true
+        },
+        "trusted_scope": {
+          "family_id": "F1",
+          "kind": "personal",
+          "member_ids": [
+            "M1"
+          ]
+        },
+        "authorized_accounts": {
+          "M1": [
+            "A",
+            "C"
+          ]
+        },
+        "member_id": "M1",
+        "coverage_by_account": [
+          {
+            "member_id": "M1",
+            "accounts": [
+              {
+                "account_id": "A",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              },
+              {
+                "account_id": "C",
+                "covered_from": "2026-11-01",
+                "covered_through": "2026-11-20",
+                "updated_at": "2026-11-20T21:00:00Z"
+              }
+            ],
+            "complete": true
+          }
+        ],
+        "import_id": "synthetic-import-M1"
+      },
+      "description": "Репрезентативная выборка пяти категорий, банка и наличных. Контрольный повтор с валидным устойчивым UUID ручного источника",
+      "repeat": 3
+    }
+  ]
+}
