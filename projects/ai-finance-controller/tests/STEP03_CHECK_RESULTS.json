@@ -1,0 +1,454 @@
+{
+  "method": "JS deterministic checks executed against saved manual outputs; not exhaustive schema validation or independent LLM execution",
+  "summary": {
+    "checks": 34,
+    "passed": 34,
+    "failed": []
+  },
+  "checks": [
+    {
+      "id": "T-01",
+      "name": "source coverage by refs",
+      "actual": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "expected": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-01",
+      "name": "valid amounts",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "id": "T-02",
+      "name": "source coverage by refs",
+      "actual": [
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ],
+      "expected": [
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-02",
+      "name": "valid amounts",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "id": "T-03",
+      "name": "source coverage by refs",
+      "actual": [
+        "k",
+        "m",
+        "n",
+        "o"
+      ],
+      "expected": [
+        "k",
+        "m",
+        "n",
+        "o"
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-03",
+      "name": "valid amounts",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "id": "T-01",
+      "name": "net",
+      "actual": 2500000,
+      "expected": 2500000,
+      "pass": true
+    },
+    {
+      "id": "T-01",
+      "name": "dedup",
+      "actual": [
+        "b"
+      ],
+      "expected": [
+        "b"
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-02",
+      "name": "net",
+      "actual": 700000,
+      "expected": 700000,
+      "pass": true
+    },
+    {
+      "id": "T-02",
+      "name": "transfer pair",
+      "actual": [
+        "h",
+        "g"
+      ],
+      "expected": [
+        "h",
+        "g"
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-02",
+      "name": "refund link",
+      "actual": "e",
+      "expected": "e",
+      "pass": true
+    },
+    {
+      "id": "T-03",
+      "name": "net",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "id": "T-03",
+      "name": "status",
+      "actual": "partial",
+      "expected": "partial",
+      "pass": true
+    },
+    {
+      "id": "T-03",
+      "name": "review count",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "id": "T-04",
+      "name": "row food",
+      "actual": {
+        "category_id": "food",
+        "plan_minor": 2000000,
+        "plan_to_date_minor": 1300000,
+        "actual_minor": 1500000,
+        "variance_to_date_minor": 200000,
+        "remaining_minor": 500000,
+        "execution_pct": 75
+      },
+      "expected": {
+        "category_id": "food",
+        "plan_minor": 2000000,
+        "plan_to_date_minor": 1300000,
+        "actual_minor": 1500000,
+        "variance_to_date_minor": 200000,
+        "remaining_minor": 500000,
+        "execution_pct": 75
+      },
+      "pass": true
+    },
+    {
+      "id": "T-04",
+      "name": "row utilities",
+      "actual": {
+        "category_id": "utilities",
+        "plan_minor": 1000000,
+        "plan_to_date_minor": 1000000,
+        "actual_minor": 1000000,
+        "variance_to_date_minor": 0,
+        "remaining_minor": 0,
+        "execution_pct": 100
+      },
+      "expected": {
+        "category_id": "utilities",
+        "plan_minor": 1000000,
+        "plan_to_date_minor": 1000000,
+        "actual_minor": 1000000,
+        "variance_to_date_minor": 0,
+        "remaining_minor": 0,
+        "execution_pct": 100
+      },
+      "pass": true
+    },
+    {
+      "id": "T-04",
+      "name": "totals",
+      "actual": {
+        "plan_minor": 3000000,
+        "plan_to_date_minor": 2300000,
+        "actual_minor": 2500000,
+        "variance_to_date_minor": 200000,
+        "remaining_minor": 500000,
+        "execution_pct": 83.33
+      },
+      "expected": {
+        "plan_minor": 3000000,
+        "plan_to_date_minor": 2300000,
+        "actual_minor": 2500000,
+        "variance_to_date_minor": 200000,
+        "remaining_minor": 500000,
+        "execution_pct": 83.33
+      },
+      "pass": true
+    },
+    {
+      "id": "T-04",
+      "name": "status",
+      "actual": "ok",
+      "expected": "ok",
+      "pass": true
+    },
+    {
+      "id": "T-05",
+      "name": "row food",
+      "actual": {
+        "category_id": "food",
+        "plan_minor": 0,
+        "plan_to_date_minor": 0,
+        "actual_minor": 700000,
+        "variance_to_date_minor": 700000,
+        "remaining_minor": -700000,
+        "execution_pct": null
+      },
+      "expected": {
+        "category_id": "food",
+        "plan_minor": 0,
+        "plan_to_date_minor": 0,
+        "actual_minor": 700000,
+        "variance_to_date_minor": 700000,
+        "remaining_minor": -700000,
+        "execution_pct": null
+      },
+      "pass": true
+    },
+    {
+      "id": "T-05",
+      "name": "row other",
+      "actual": {
+        "category_id": "other",
+        "plan_minor": null,
+        "plan_to_date_minor": null,
+        "actual_minor": 50000,
+        "variance_to_date_minor": null,
+        "remaining_minor": null,
+        "execution_pct": null
+      },
+      "expected": {
+        "category_id": "other",
+        "plan_minor": null,
+        "plan_to_date_minor": null,
+        "actual_minor": 50000,
+        "variance_to_date_minor": null,
+        "remaining_minor": null,
+        "execution_pct": null
+      },
+      "pass": true
+    },
+    {
+      "id": "T-05",
+      "name": "totals",
+      "actual": {
+        "plan_minor": null,
+        "plan_to_date_minor": null,
+        "actual_minor": 750000,
+        "variance_to_date_minor": null,
+        "remaining_minor": null,
+        "execution_pct": null
+      },
+      "expected": {
+        "plan_minor": null,
+        "plan_to_date_minor": null,
+        "actual_minor": 750000,
+        "variance_to_date_minor": null,
+        "remaining_minor": null,
+        "execution_pct": null
+      },
+      "pass": true
+    },
+    {
+      "id": "T-05",
+      "name": "status",
+      "actual": "ok",
+      "expected": "ok",
+      "pass": true
+    },
+    {
+      "id": "T-06",
+      "name": "row food",
+      "actual": {
+        "category_id": "food",
+        "plan_minor": 2000000,
+        "plan_to_date_minor": null,
+        "actual_minor": 1200000,
+        "variance_to_date_minor": null,
+        "remaining_minor": 800000,
+        "execution_pct": 60
+      },
+      "expected": {
+        "category_id": "food",
+        "plan_minor": 2000000,
+        "plan_to_date_minor": null,
+        "actual_minor": 1200000,
+        "variance_to_date_minor": null,
+        "remaining_minor": 800000,
+        "execution_pct": 60
+      },
+      "pass": true
+    },
+    {
+      "id": "T-06",
+      "name": "totals",
+      "actual": {
+        "plan_minor": 2000000,
+        "plan_to_date_minor": null,
+        "actual_minor": 1200000,
+        "variance_to_date_minor": null,
+        "remaining_minor": 800000,
+        "execution_pct": 60
+      },
+      "expected": {
+        "plan_minor": 2000000,
+        "plan_to_date_minor": null,
+        "actual_minor": 1200000,
+        "variance_to_date_minor": null,
+        "remaining_minor": 800000,
+        "execution_pct": 60
+      },
+      "pass": true
+    },
+    {
+      "id": "T-06",
+      "name": "status",
+      "actual": "partial",
+      "expected": "partial",
+      "pass": true
+    },
+    {
+      "id": "T-07",
+      "name": "scenario food",
+      "actual": [
+        2100000,
+        2250000,
+        2400000
+      ],
+      "expected": [
+        2100000,
+        2250000,
+        2400000
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-07",
+      "name": "scenario utilities",
+      "actual": [
+        1000000,
+        1000000,
+        1000000
+      ],
+      "expected": [
+        1000000,
+        1000000,
+        1000000
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-07",
+      "name": "total scenarios",
+      "actual": [
+        3100000,
+        3250000,
+        3400000
+      ],
+      "expected": [
+        3100000,
+        3250000,
+        3400000
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-07",
+      "name": "variance",
+      "actual": 250000,
+      "expected": 250000,
+      "pass": true
+    },
+    {
+      "id": "T-08",
+      "name": "scenario other",
+      "actual": [
+        2300000,
+        2400000,
+        2500000
+      ],
+      "expected": [
+        2300000,
+        2400000,
+        2500000
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-08",
+      "name": "total scenarios",
+      "actual": [
+        2300000,
+        2400000,
+        2500000
+      ],
+      "expected": [
+        2300000,
+        2400000,
+        2500000
+      ],
+      "pass": true
+    },
+    {
+      "id": "T-08",
+      "name": "variance",
+      "actual": -100000,
+      "expected": -100000,
+      "pass": true
+    },
+    {
+      "id": "T-09",
+      "name": "blocked",
+      "actual": "blocked",
+      "expected": "blocked",
+      "pass": true
+    },
+    {
+      "id": "T-09",
+      "name": "no forecast",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    }
+  ]
+}
